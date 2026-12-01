@@ -33,6 +33,13 @@ TrigTrkConfig.Apr.HelixFinder.minNHelixStrawHits @protect_ignore: 12
 TrigTrkConfig.Apr.HelixFinder.minNHelixComboHits @protect_ignore: 10
 TrigTrkConfig.Apr.HelixFinder.minSeedCircleHits  @protect_ignore: 7
 TrigTrkConfig.Apr.HelixFinder.minFinalSeedHits   @protect_ignore: 7
+# phi-z seed line finding and candidate selection (Offline CalPatRec AgnosticHelixFinder defaults)
+TrigTrkConfig.Apr.HelixFinder.segMultiplier        @protect_ignore: 3.0
+TrigTrkConfig.Apr.HelixFinder.maxSegmentChi2       @protect_ignore: 2.0
+TrigTrkConfig.Apr.HelixFinder.maxPhiZResidual      @protect_ignore: 2.0
+TrigTrkConfig.Apr.HelixFinder.maxHelixCandidates   @protect_ignore: 1
+TrigTrkConfig.Apr.HelixFinder.acceptHelixStrawHits @protect_ignore: 0
+TrigTrkConfig.Apr.HelixFinder.targetRefitSigma     @protect_ignore: 0.
 
 TrigTrkConfig.Apr.TCMinNStrawHits @protect_ignore: 15 # time cluster filters
 TrigTrkConfig.Apr.HSMinNStrawHits @protect_ignore: 15 # helix seed filters
