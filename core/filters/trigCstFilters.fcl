@@ -16,7 +16,7 @@ TrigCstFilters:{
     minNCaloDigi: -1
     minNStrawDigi: 8
     module_type: "DigiFilter"
-    strawDigiCollection: "makeSD"
+    strawDigiCollection: "TrigMakeSD"
     useCaloDigi: false
     useStrawDigi: true
   }
@@ -48,7 +48,7 @@ TrigCstFilters:{
     minNCaloDigi: -1
     minNStrawDigi: 8
     module_type: "DigiFilter"
-    strawDigiCollection: "makeSD"
+    strawDigiCollection: "TrigMakeSD"
     useCaloDigi: false
     useStrawDigi: true
   }
@@ -67,7 +67,7 @@ TrigCstFilters:{
     minNCaloDigi: -1
     minNStrawDigi: 8
     module_type: "DigiFilter"
-    strawDigiCollection: "makeSD"
+    strawDigiCollection: "TrigMakeSD"
     useCaloDigi: false
     useStrawDigi: true
   }

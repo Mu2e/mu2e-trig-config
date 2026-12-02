@@ -1,3 +1,9 @@
 physics.producers.TrigMakeSH       : { @table::TrigProducers.producers.TrigMakeSHFromDigi       }
 physics.producers.TrigOffSpMakeSH  : { @table::TrigProducers.producers.TrigOffSpMakeSHFromDigi  }
 physics.producers.CaloHitMakerFast : { @table::TrigProducers.producers.CaloHitMakerFastFromDigi }
+# On simulated digis there are no tracker fragments, so the occupancy filters count the
+# simulated straw digis instead of the (empty) output of the trigger's unpacker
+physics.filters.MinBiasSDCountFilter.strawDigiCollection            : "makeSD"
+physics.filters.CstSDCountFilter.strawDigiCollection                : "makeSD"
+physics.filters.CstTimeClusterSDCountFilter.strawDigiCollection     : "makeSD"
+physics.filters.CstCosmicTrackSeedSDCountFilter.strawDigiCollection : "makeSD"

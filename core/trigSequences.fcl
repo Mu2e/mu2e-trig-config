@@ -346,17 +346,8 @@ TrigSupPaths:{
   #minimum bias filters
   minBias_unbiased : [ @sequence::TrigRecoSequences.cfoDataGen,  MinBiasUnbiasedPS ]
 
-  #StrawDigi occupancy
-  minBias_SDCount : [ @sequence::TrigRecoSequences.cfoDataGen,  MinBiasSDCountPS, MinBiasSDCountFilter]
-
-  #filter to select events with large occupancy in the tracker
-  #largeSDCount       : [ @sequence::TrigRecoSequences.cfoDataGen,  largeSDCountPS, largeSDCountFilter]
-
-  #StrawDigi occupancy
-  minBias_CDCount : [ @sequence::TrigRecoSequences.cfoDataGen,  MinBiasCDCountPS, MinBiasCDCountFilter]
-
-  #filter to select events with large occupancy in the tracker
-  #largeCDCount       : [ @sequence::TrigRecoSequences.cfoDataGen,  largeCDCountPS, largeCDCountFilter]
+  #StrawDigi occupancy. The unpacker runs after the prescale, so only prescaled events pay for it
+  minBias_SDCount : [ @sequence::TrigRecoSequences.cfoDataGen,  MinBiasSDCountPS, TrigMakeSD, MinBiasSDCountFilter]
 
   # luminosity stream info
   lumiStream      : [ @sequence::TrigRecoSequences.cfoDataGen,
