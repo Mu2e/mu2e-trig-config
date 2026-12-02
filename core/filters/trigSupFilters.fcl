@@ -16,7 +16,7 @@ TrigSupFilters:{
     minNCaloDigi: -1
     minNStrawDigi: 10
     module_type: "DigiFilter"
-    strawDigiCollection: "TrigMakeSD"
+    strawDigiCollection: "makeSD"
     triggerPath: "minBiasStrawDigiCount"
     useCaloDigi: false
     useStrawDigi: true

@@ -1,7 +1,11 @@
 BEGIN_PROLOG
 
 TrigTrkProducers : {
-  TrigMakeSD: {
+  # Straw digis from the tracker fragments. The label is the one Offline reconstruction and
+  # simulation use, so a job that runs both shares one collection. The trigger's hit makers
+  # use the firmware fit (FitType 5) and never read waveforms, so a job that needs them
+  # (e.g. PassN reco) can set saveWaveforms: true without changing the trigger.
+  makeSD: {
     @table::DAQ.producers.makeSD
     saveWaveforms: false
   }
@@ -24,7 +28,7 @@ TrigTrkProducers : {
     FilterHits              : false
     WriteStrawHitCollection : false
     StrawDigiADCWaveformCollectionTag : "notUsed"
-    StrawDigiCollectionTag : "TrigMakeSD"
+    StrawDigiCollectionTag : "makeSD"
     ProtonBunchTimeTag : "EWMProducer"
     EventWindowMarker  : "EWMProducer"
   }
@@ -117,7 +121,7 @@ TrigTrkProducers : {
   # Hit-making for commissioning
   TrigComMakeSH: {
       @table::TrkHitReco.producers.makeSH
-      FitType                           : 5 # firmware fit; TrigMakeSD does not save waveforms
+      FitType                           : 5 # firmware fit; does not read waveforms
       FilterHits                        : false
       WriteStrawHitCollection           : true
       MinimumTime                       : 0
@@ -126,7 +130,7 @@ TrigTrkProducers : {
       MaximumEnergy                     : 0.005
       MinimumRadius                     : 350.0
       MaximumRadius                     : 750.0
-      StrawDigiCollectionTag            : "TrigMakeSD"
+      StrawDigiCollectionTag            : "makeSD"
       StrawDigiADCWaveformCollectionTag: "notUsed"
       ProtonBunchTimeTag                : "EWMProducer"
       EventWindowMarker                 : "EWMProducer"

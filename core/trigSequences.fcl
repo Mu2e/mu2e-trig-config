@@ -348,7 +348,7 @@ TrigSupPaths:{
   minBias_unbiased : [ @sequence::TrigRecoSequences.cfoDataGen,  MinBiasUnbiasedPS ]
 
   #StrawDigi occupancy. The unpacker runs after the prescale, so only prescaled events pay for it
-  minBias_SDCount : [ @sequence::TrigRecoSequences.cfoDataGen,  MinBiasSDCountPS, TrigMakeSD, MinBiasSDCountFilter]
+  minBias_SDCount : [ @sequence::TrigRecoSequences.cfoDataGen,  MinBiasSDCountPS, makeSD, MinBiasSDCountFilter]
 
   # luminosity stream info
   lumiStream      : [ @sequence::TrigRecoSequences.cfoDataGen,
@@ -364,10 +364,10 @@ TrigSupPaths:{
 TrigTrkOnlyPaths:{
   # Require both the straw-hit and time-cluster filters to accept the event.
   trk_TC : [ @sequence::TrigRecoSequences.cfoDataGen, TrkTCPS,
-    TrigMakeSD, TrigComMakeSH, TrkSHStrawHitFilter,
+    makeSD, TrigComMakeSH, TrkSHStrawHitFilter,
     TrkTCSimpleTimeCluster, TrkTCTCFilter, TrkTCTriggerInfoMerger ]
   trk_SH : [ @sequence::TrigRecoSequences.cfoDataGen, TrkSHPS,
-    TrigMakeSD, TrigComMakeSH, TrkSHStrawHitFilter,
+    makeSD, TrigComMakeSH, TrkSHStrawHitFilter,
     TrkSHTriggerInfoMerger ]
 }
 
