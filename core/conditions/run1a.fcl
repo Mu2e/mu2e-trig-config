@@ -6,7 +6,8 @@
 # with @protect_ignore so the run2.fcl defaults included later don't replace
 # them. Parameters not set here keep their run2.fcl values.
 #
-# Coverage: only the standard CPR/APR helix finder settings and time cluster,
+# Coverage: only the standard CPR/APR helix finder settings (APR: hit minima,
+# phi-z seed line cuts, candidate selection, target refit) and time cluster,
 # helix seed, and kal seed hit thresholds have been tuned for this scenario.
 # Other CPR/APR parameters (e.g. AprHlx*, AprProton, AprTC* and the proton
 # helix finder) have not been evaluated yet and keep their nominal values; they
@@ -31,6 +32,15 @@ TrigTrkConfig.Apr.HelixFinder.minNHelixStrawHits @protect_ignore: 8
 TrigTrkConfig.Apr.HelixFinder.minNHelixComboHits @protect_ignore: 6
 TrigTrkConfig.Apr.HelixFinder.minSeedCircleHits  @protect_ignore: 5
 TrigTrkConfig.Apr.HelixFinder.minFinalSeedHits   @protect_ignore: 5
+# looser phi-z seed lines, best of up to 3 helix candidates (accept one with >= 20 straw hits at
+# once), target-constrained refit of the best candidate if |d0| > 100 mm (recovers wrong-lambda
+# helices with dead panels and fewer hits per track)
+TrigTrkConfig.Apr.HelixFinder.segMultiplier        @protect_ignore: 2
+TrigTrkConfig.Apr.HelixFinder.maxSegmentChi2       @protect_ignore: 4
+TrigTrkConfig.Apr.HelixFinder.maxPhiZResidual      @protect_ignore: 3
+TrigTrkConfig.Apr.HelixFinder.maxHelixCandidates   @protect_ignore: 3
+TrigTrkConfig.Apr.HelixFinder.acceptHelixStrawHits @protect_ignore: 20
+TrigTrkConfig.Apr.HelixFinder.targetRefitSigma     @protect_ignore: 100
 
 TrigTrkConfig.Apr.TCMinNStrawHits @protect_ignore: 10
 TrigTrkConfig.Apr.HSMinNStrawHits @protect_ignore: 10

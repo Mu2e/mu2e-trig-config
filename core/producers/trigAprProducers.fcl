@@ -19,6 +19,12 @@ TrigAprProducers : {
     minNHelixComboHits      : @local::TrigTrkConfig.Apr.HelixFinder.minNHelixComboHits
     minSeedCircleHits       : @local::TrigTrkConfig.Apr.HelixFinder.minSeedCircleHits
     minFinalSeedHits        : @local::TrigTrkConfig.Apr.HelixFinder.minFinalSeedHits
+    segMultiplier           : @local::TrigTrkConfig.Apr.HelixFinder.segMultiplier
+    maxSegmentChi2          : @local::TrigTrkConfig.Apr.HelixFinder.maxSegmentChi2
+    maxPhiZResidual         : @local::TrigTrkConfig.Apr.HelixFinder.maxPhiZResidual
+    maxHelixCandidates      : @local::TrigTrkConfig.Apr.HelixFinder.maxHelixCandidates
+    acceptHelixStrawHits    : @local::TrigTrkConfig.Apr.HelixFinder.acceptHelixStrawHits
+    targetRefitSigma        : @local::TrigTrkConfig.Apr.HelixFinder.targetRefitSigma
     doEDepFlag              : true
     eDepFlagThresh          : 0.003
   }
