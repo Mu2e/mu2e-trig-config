@@ -10,7 +10,8 @@
 #include "mu2e-trig-config/core/trigRecoSequences.fcl"
 BEGIN_PROLOG
 # Drop the EWMProducer, assume this is already in the digi data
-TrigRecoSequences.cfoDataGen : [ ]
+# Add the prefetch module to stabalize algorithm timing
+TrigRecoSequences.cfoDataGen : [ Prefetch ]
 END_PROLOG
 #include "mu2e-trig-config/core/trigSequences.fcl"
 
@@ -42,7 +43,26 @@ physics : {
    @table::TrigSequences
    #@table::TrigLoggerOutputs
 
-   producers : { @table::TrigProducers.producers }
+  producers : {
+    @table::TrigProducers.producers
+    Prefetch : {
+      module_type            : PrefetchDAQData
+      fetchCaloDigis         : true
+      fetchStrawDigis        : true
+      fetchCaloFragments     : false
+      fetchTrkFragments      : false
+      fetchAllFragments      : false
+      fetchEWM               : true
+      fetchPBT               : true
+      caloDigiCollectionTag  : "CaloDigiMaker"
+      strawDigiCollectionTag : "makeSD"
+      caloFragmentTag        : ""
+      trkFragmentTag         : ""
+      ewmTag                 : "EWMProducer"
+      pbtTag                 : "EWMProducer"
+      debugLevel             : 0
+    }
+  }
    filters   : {
       @table::TrigFilters.filters
       @table::Trig_physMenuPSConfig

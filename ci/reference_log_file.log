@@ -1,24 +1,24 @@
    ************************** Mu2e Offline **************************
      art v3_15_00    root v6_38_00    KinKal v03_10_00
-     build  /scratch/workspace/GitHubPRTests/mu2e-offline-build-test
-     build  al9-prof-e29-p112    12/02/26 14:49:22
+     build  /exp/mu2e/app/users/mmackenz/main
+     build  al9-prof-e29-p112    12/03/26 11:26:32
    ******************************************************************
 DbService  Sim_best v1_5   mu2e_conditions_prd
 DbService  textFiles: 
-GlobalConstants file: /scratch/workspace/GitHubPRTests/mu2e-offline-build-test/Offline/GlobalConstantsService/data/globalConstants_01.txt
+GlobalConstants file: /exp/mu2e/app/users/mmackenz/main/Offline/GlobalConstantsService/data/globalConstants_01.txt
 GlobalConstants lines: 175  hash: 9250714445032565678
 StrawDigisFromArtdaqFragments_module.cc:192 : debug bit    0 is set to 0
 StrawDigisFromArtdaqFragments_module.cc:192 : debug bit    1 is set to 0
-02-Dec-2026 14:54:15 CST  Initiating request to open input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1a.art"
-02-Dec-2026 14:54:16 CST  Opened input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1a.art"
+03-Dec-2026 11:34:04 CST  Initiating request to open input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1a.art"
+03-Dec-2026 11:34:04 CST  Opened input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1a.art"
 TprHlxDe30pIPAHSFilter NO HELIX CUT HAS BEEN SET FOR THE HELICES WITH NEGATIVE HELICITY. IF THAT'S NOT THE DESIRED BEHAVIOUR REVIEW YOUR CONFIGURATION!
 TprHlxDe30pIPAPhiHSFilter NO HELIX CUT HAS BEEN SET FOR THE HELICES WITH NEGATIVE HELICITY. IF THAT'S NOT THE DESIRED BEHAVIOUR REVIEW YOUR CONFIGURATION!
-Geometry file: /scratch/workspace/GitHubPRTests/mu2e-offline-build-test/Offline/Mu2eG4/geom/geom_common.txt
+Geometry file: /exp/mu2e/app/users/mmackenz/main/Offline/Mu2eG4/geom/geom_common.txt
 Geometry lines: 23765  hash: 6470307791502273221
-BField file: /scratch/workspace/GitHubPRTests/mu2e-offline-build-test/Offline/Mu2eG4/geom/bfgeom_reco_v01.txt
+BField file: /exp/mu2e/app/users/mmackenz/main/Offline/Mu2eG4/geom/bfgeom_reco_v01.txt
 BField lines: 98  hash: 3243269116804334601
-Begin processing the 1st record. run: 1202 subRun: 0 event: 1 at 02-Dec-2026 14:54:16 CST
-DbReader::fillValCache took 0.175622 s
+Begin processing the 1st record. run: 1202 subRun: 0 event: 1 at 03-Dec-2026 11:34:15 CST
+DbReader::fillValCache took 0.124365 s
 DbEngine confirmed purpose and version:
 Sim_best 1/5/-1
 DbEngine IoV summary
@@ -43,616 +43,617 @@ DbEngine IoV summary
              CRVSiPM      10
            CRVPhoton      10
              CRVTime      10
-DbEngine inclusive beginJob time was 0.175941 s
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 1
+DbEngine inclusive beginJob time was 0.12471 s
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 1
 Event run: 1202 subRun: 0 event: 1: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 2nd record. run: 1202 subRun: 0 event: 2 at 02-Dec-2026 14:54:17 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 2
+Begin processing the 2nd record. run: 1202 subRun: 0 event: 2 at 03-Dec-2026 11:34:16 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 2
 Event run: 1202 subRun: 0 event: 2: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 3rd record. run: 1202 subRun: 0 event: 3 at 02-Dec-2026 14:54:17 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 3
+Begin processing the 3rd record. run: 1202 subRun: 0 event: 3 at 03-Dec-2026 11:34:16 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 3
 Event run: 1202 subRun: 0 event: 3: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 4
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 4
 Event run: 1202 subRun: 0 event: 4: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 5th record. run: 1202 subRun: 0 event: 5 at 02-Dec-2026 14:54:17 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 5
+Begin processing the 5th record. run: 1202 subRun: 0 event: 5 at 03-Dec-2026 11:34:16 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 5
 Event run: 1202 subRun: 0 event: 5: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 6
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 6
 Event run: 1202 subRun: 0 event: 6: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 7
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 7
 Event run: 1202 subRun: 0 event: 7: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 8
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 8
 Event run: 1202 subRun: 0 event: 8: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 9th record. run: 1202 subRun: 0 event: 9 at 02-Dec-2026 14:54:17 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 9
+Begin processing the 9th record. run: 1202 subRun: 0 event: 9 at 03-Dec-2026 11:34:16 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 9
 Event run: 1202 subRun: 0 event: 9: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 10
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 10
 Event run: 1202 subRun: 0 event: 10: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 11
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 11
 Event run: 1202 subRun: 0 event: 11: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 12
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 12
 Event run: 1202 subRun: 0 event: 12: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 13
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 13
 Event run: 1202 subRun: 0 event: 13: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 14
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 14
 Event run: 1202 subRun: 0 event: 14: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 15
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 15
 Event run: 1202 subRun: 0 event: 15: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 16
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 16
 Event run: 1202 subRun: 0 event: 16: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 17th record. run: 1202 subRun: 0 event: 17 at 02-Dec-2026 14:54:17 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 17
+Begin processing the 17th record. run: 1202 subRun: 0 event: 17 at 03-Dec-2026 11:34:16 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 17
 Event run: 1202 subRun: 0 event: 17: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 18
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 18
 Event run: 1202 subRun: 0 event: 18: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 19
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 19
 Event run: 1202 subRun: 0 event: 19: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 20
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 20
 Event run: 1202 subRun: 0 event: 20: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 21
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 21
 Event run: 1202 subRun: 0 event: 21: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 22
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 22
 Event run: 1202 subRun: 0 event: 22: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 23
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 23
 Event run: 1202 subRun: 0 event: 23: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 24
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 24
 Event run: 1202 subRun: 0 event: 24: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 25
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 25
 Event run: 1202 subRun: 0 event: 25: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 26
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 26
 Event run: 1202 subRun: 0 event: 26: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 27
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 27
 Event run: 1202 subRun: 0 event: 27: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 28
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 28
 Event run: 1202 subRun: 0 event: 28: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 29
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 29
 Event run: 1202 subRun: 0 event: 29: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 30
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 30
 Event run: 1202 subRun: 0 event: 30: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 31
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 31
 Event run: 1202 subRun: 0 event: 31: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 32
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 32
 Event run: 1202 subRun: 0 event: 32: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 33rd record. run: 1202 subRun: 0 event: 33 at 02-Dec-2026 14:54:17 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 33
+Begin processing the 33rd record. run: 1202 subRun: 0 event: 33 at 03-Dec-2026 11:34:16 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 33
 Event run: 1202 subRun: 0 event: 33: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 34
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 34
 Event run: 1202 subRun: 0 event: 34: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 35
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 35
 Event run: 1202 subRun: 0 event: 35: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 36
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 36
 Event run: 1202 subRun: 0 event: 36: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 37
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 37
 Event run: 1202 subRun: 0 event: 37: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 38
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 38
 Event run: 1202 subRun: 0 event: 38: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 39
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 39
 Event run: 1202 subRun: 0 event: 39: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 40
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 40
 Event run: 1202 subRun: 0 event: 40: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 41
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 41
 Event run: 1202 subRun: 0 event: 41: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 42
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 42
 Event run: 1202 subRun: 0 event: 42: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 43
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 43
 Event run: 1202 subRun: 0 event: 43: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 44
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 44
 Event run: 1202 subRun: 0 event: 44: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 45
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 45
 Event run: 1202 subRun: 0 event: 45: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 46
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 46
 Event run: 1202 subRun: 0 event: 46: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 47
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 47
 Event run: 1202 subRun: 0 event: 47: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 48
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 48
 Event run: 1202 subRun: 0 event: 48: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 49
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 49
 Event run: 1202 subRun: 0 event: 49: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 50
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 50
 Event run: 1202 subRun: 0 event: 50: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 51
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 51
 Event run: 1202 subRun: 0 event: 51: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 52
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 52
 Event run: 1202 subRun: 0 event: 52: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 53
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 53
 Event run: 1202 subRun: 0 event: 53: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:17 CST run: 1202 subRun: 0 event: 54
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 54
 Event run: 1202 subRun: 0 event: 54: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 55
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 55
 Event run: 1202 subRun: 0 event: 55: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 56
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 56
 Event run: 1202 subRun: 0 event: 56: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 57
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 57
 Event run: 1202 subRun: 0 event: 57: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 58
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:16 CST run: 1202 subRun: 0 event: 58
 Event run: 1202 subRun: 0 event: 58: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 59
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 59
 Event run: 1202 subRun: 0 event: 59: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 60
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 60
 Event run: 1202 subRun: 0 event: 60: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 61
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 61
 Event run: 1202 subRun: 0 event: 61: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 62
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 62
 Event run: 1202 subRun: 0 event: 62: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 63
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 63
 Event run: 1202 subRun: 0 event: 63: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 64
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 64
 Event run: 1202 subRun: 0 event: 64: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 65th record. run: 1202 subRun: 0 event: 65 at 02-Dec-2026 14:54:18 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 65
+Begin processing the 65th record. run: 1202 subRun: 0 event: 65 at 03-Dec-2026 11:34:17 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 65
 Event run: 1202 subRun: 0 event: 65: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 66
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 66
 Event run: 1202 subRun: 0 event: 66: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 67
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 67
 Event run: 1202 subRun: 0 event: 67: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 68
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 68
 Event run: 1202 subRun: 0 event: 68: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 69
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 69
 Event run: 1202 subRun: 0 event: 69: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 70
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 70
 Event run: 1202 subRun: 0 event: 70: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 71
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 71
 Event run: 1202 subRun: 0 event: 71: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 72
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 72
 Event run: 1202 subRun: 0 event: 72: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 73
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 73
 Event run: 1202 subRun: 0 event: 73: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 74
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 74
 Event run: 1202 subRun: 0 event: 74: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 75
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 75
 Event run: 1202 subRun: 0 event: 75: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 76
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 76
 Event run: 1202 subRun: 0 event: 76: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 77
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 77
 Event run: 1202 subRun: 0 event: 77: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 78
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 78
 Event run: 1202 subRun: 0 event: 78: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 79
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 79
 Event run: 1202 subRun: 0 event: 79: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 80
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 80
 Event run: 1202 subRun: 0 event: 80: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 81
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 81
 Event run: 1202 subRun: 0 event: 81: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 82
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 82
 Event run: 1202 subRun: 0 event: 82: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 83
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 83
 Event run: 1202 subRun: 0 event: 83: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 84
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 84
 Event run: 1202 subRun: 0 event: 84: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 85
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 85
 Event run: 1202 subRun: 0 event: 85: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 86
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 86
 Event run: 1202 subRun: 0 event: 86: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 87
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 87
 Event run: 1202 subRun: 0 event: 87: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 88
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 88
 Event run: 1202 subRun: 0 event: 88: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 89
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 89
 Event run: 1202 subRun: 0 event: 89: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 90
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 90
 Event run: 1202 subRun: 0 event: 90: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 91
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 91
 Event run: 1202 subRun: 0 event: 91: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 92
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 92
 Event run: 1202 subRun: 0 event: 92: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 93
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 93
 Event run: 1202 subRun: 0 event: 93: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 94
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 94
 Event run: 1202 subRun: 0 event: 94: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 95
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 95
 Event run: 1202 subRun: 0 event: 95: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 96
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 96
 Event run: 1202 subRun: 0 event: 96: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 97
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 97
 Event run: 1202 subRun: 0 event: 97: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 98
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 98
 Event run: 1202 subRun: 0 event: 98: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 99
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 99
 Event run: 1202 subRun: 0 event: 99: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:18 CST run: 1202 subRun: 0 event: 100
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:17 CST run: 1202 subRun: 0 event: 100
 Event run: 1202 subRun: 0 event: 100: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 129th record. run: 1202 subRun: 0 event: 129 at 02-Dec-2026 14:54:18 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:20 CST run: 1202 subRun: 0 event: 200
+Begin processing the 129th record. run: 1202 subRun: 0 event: 129 at 03-Dec-2026 11:34:17 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:18 CST run: 1202 subRun: 0 event: 200
 Event run: 1202 subRun: 0 event: 200: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 257th record. run: 1202 subRun: 0 event: 257 at 02-Dec-2026 14:54:20 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:21 CST run: 1202 subRun: 0 event: 300
+Begin processing the 257th record. run: 1202 subRun: 0 event: 257 at 03-Dec-2026 11:34:19 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:20 CST run: 1202 subRun: 0 event: 300
 Event run: 1202 subRun: 0 event: 300: Event header object not found (EWMProducer), adding an empty one
 %MSG
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:25 CST run: 1202 subRun: 0 event: 500
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:23 CST run: 1202 subRun: 0 event: 500
 Event run: 1202 subRun: 0 event: 500: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 513th record. run: 1202 subRun: 0 event: 513 at 02-Dec-2026 14:54:25 CST
+Begin processing the 513th record. run: 1202 subRun: 0 event: 513 at 03-Dec-2026 11:34:23 CST
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:31 CST run: 1202 subRun: 0 event: 900
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:29 CST run: 1202 subRun: 0 event: 900
 Event run: 1202 subRun: 0 event: 900: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 1025th record. run: 1202 subRun: 0 event: 1025 at 02-Dec-2026 14:54:33 CST
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:54:44 CST run: 1202 subRun: 0 event: 1700
+Begin processing the 1025th record. run: 1202 subRun: 0 event: 1025 at 03-Dec-2026 11:34:31 CST
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:34:41 CST run: 1202 subRun: 0 event: 1700
 Event run: 1202 subRun: 0 event: 1700: Event header object not found (EWMProducer), adding an empty one
 %MSG
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
-Begin processing the 2049th record. run: 1202 subRun: 0 event: 2049 at 02-Dec-2026 14:54:49 CST
+Begin processing the 2049th record. run: 1202 subRun: 0 event: 2049 at 03-Dec-2026 11:34:46 CST
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:55:07 CST run: 1202 subRun: 0 event: 3300
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:35:03 CST run: 1202 subRun: 0 event: 3300
 Event run: 1202 subRun: 0 event: 3300: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 4097th record. run: 1202 subRun: 1 event: 97 at 02-Dec-2026 14:55:19 CST
+Begin processing the 4097th record. run: 1202 subRun: 1 event: 97 at 03-Dec-2026 11:35:15 CST
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:55:56 CST run: 1202 subRun: 1 event: 2500
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:35:50 CST run: 1202 subRun: 1 event: 2500
 Event run: 1202 subRun: 1 event: 2500: Event header object not found (EWMProducer), adding an empty one
 %MSG
-Begin processing the 8193rd record. run: 1202 subRun: 2 event: 193 at 02-Dec-2026 14:56:23 CST
-02-Dec-2026 14:56:50 CST  Closed input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1a.art"
-02-Dec-2026 14:56:50 CST  Initiating request to open input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1b.art"
-02-Dec-2026 14:56:50 CST  Opened input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1b.art"
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  02-Dec-2026 14:57:35 CST run: 1202 subRun: 3 event: 900
+Begin processing the 8193rd record. run: 1202 subRun: 2 event: 193 at 03-Dec-2026 11:36:17 CST
+03-Dec-2026 11:36:44 CST  Closed input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1a.art"
+03-Dec-2026 11:36:44 CST  Initiating request to open input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1b.art"
+03-Dec-2026 11:36:44 CST  Opened input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1b.art"
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@BeginModule  03-Dec-2026 11:37:28 CST run: 1202 subRun: 3 event: 900
 Event run: 1202 subRun: 3 event: 900: Event header object not found (EWMProducer), adding an empty one
 %MSG
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
-Begin processing the 16385th record. run: 1202 subRun: 4 event: 385 at 02-Dec-2026 14:58:26 CST
+Begin processing the 16385th record. run: 1202 subRun: 4 event: 385 at 03-Dec-2026 11:38:19 CST
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
 ProtonCandidate::addSeed ERROR: trying to add hit in a wrong panel
-02-Dec-2026 14:59:22 CST  Closed input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1b.art"
-%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@EndJob  02-Dec-2026 14:59:22 CST ModuleEndJob
+03-Dec-2026 11:39:14 CST  Closed input file "/cvmfs/mu2e.opensciencegrid.org/DataFiles/Validation/skim_NoPrimary1BB_1b.art"
+%MSG-w LumiStreamFilter:  LumiStreamFilter:LumiBuffer@EndJob  03-Dec-2026 11:39:14 CST ModuleEndJob
 Event header object not found in 20000 of 20000 events, an empty object was added for each
 %MSG
 
 =====================================================================================================================================================================
 TimeTracker printout (sec)                                                             Min           Avg           Max         Median          RMS         nEvts   
 =====================================================================================================================================================================
-Full event                                                                         0.00142122     0.0151843     0.741016     0.00955281     0.0167641      20000   
+Full event                                                                          0.0014408     0.0148194     0.653311     0.00923782     0.0162601      20000   
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
-source:RootInput(read)                                                             8.1542e-05    0.000117544   0.00107768    0.000110653   3.36401e-05     20000   
-lumiStream:LumiStreamPS:PrescaleEvent                                               9.22e-06     1.12559e-05    0.0051115     1.039e-05    4.12224e-05     20000   
-lumiStream:CaloHitMakerFast:CaloHitMakerFast                                       0.000101883   0.000617714   0.00310973    0.000508155   0.000392063     20000   
-lumiStream:CaloClusterFast:CaloClusterFast                                          9.72e-06     6.24634e-05   0.000371501   5.10615e-05   4.0834e-05      20000   
-lumiStream:TrigMakeSD:StrawDigisFromArtdaqFragments                                 8.021e-06    9.2261e-06    0.000141735    9.13e-06     1.21729e-06     20000   
-lumiStream:TrigMakeSH:StrawHitReco                                                 4.1152e-05    0.000460384    0.731399     0.00035387    0.00517552      20000   
-lumiStream:TrigMakePH:CombineStrawHits                                              9.041e-06    8.18225e-05   0.000837834   6.4327e-05    6.18108e-05     20000   
-lumiStream:TrigFlagPH:DeltaFinder                                                   2.102e-05    0.000301571   0.00449057    0.000193001   0.00034078      20000   
-lumiStream:TrigTZClusterFinder:TZClusterFinder                                      1.846e-05    9.2662e-05    0.00070537    6.8102e-05    7.50776e-05     20000   
-lumiStream:LumiBuffer:LumiStreamFilter                                             3.5361e-05    3.87081e-05   0.000384073   3.8002e-05    4.25292e-06     20000   
-calo_N0Source:CaloN0SourcePS:PrescaleEvent                                           2.8e-06     3.39976e-06    1.183e-05     3.34e-06     4.48876e-07     20000   
-minBias_CDCount:MinBiasCDCountPS:PrescaleEvent                                      1.67e-06     2.0388e-06      1.1e-05      2.01e-06     3.14148e-07     20000   
-minBias_SDCount:MinBiasSDCountPS:PrescaleEvent                                      1.52e-06     1.85679e-06    9.29e-06      1.82e-06     2.92119e-07     20000   
-cst_CosmicTrackSeed:CstCosmicTrackSeedPS:PrescaleEvent                               1.5e-06     1.82816e-06   1.7491e-05     1.78e-06     3.02953e-07     20000   
-apr_TC_calo:AprTCCaloPS:PrescaleEvent                                               1.61e-06     1.87897e-06    9.351e-06     1.85e-06     2.49243e-07     20000   
-apr_TC_calo:AprTCCaloTCFilter:TimeClusterFilter                                    1.0081e-05    1.17117e-05   5.9862e-05     1.155e-05    1.00245e-06     20000   
-apr_TC:AprTCPS:PrescaleEvent                                                        1.75e-06     2.12791e-06   2.4191e-05     2.08e-06     3.65135e-07     20000   
-cst_TimeCluster:CstTimeClusterPS:PrescaleEvent                                      1.58e-06     1.86743e-06   1.5111e-05     1.83e-06     3.31828e-07     20000   
-calo_cluster_80:CaloCluster80PS:PrescaleEvent                                        1.5e-06     1.8252e-06     8.82e-06      1.79e-06     2.77187e-07     20000   
-calo_cluster_80:CaloCluster80Filter:CaloClusterCounterFilter                        5.001e-06    5.70777e-06    2.612e-05     5.62e-06      6.161e-07      20000   
-calo_cluster_75:CaloCluster75PS:PrescaleEvent                                       1.62e-06     1.92036e-06    1.548e-05     1.88e-06     2.89139e-07     20000   
-calo_cluster_75:CaloCluster75Filter:CaloClusterCounterFilter                        3.87e-06     4.50296e-06    1.644e-05     4.43e-06     5.7535e-07      20000   
-calo_cluster_70:CaloCluster70PS:PrescaleEvent                                       1.57e-06     1.8813e-06     9.691e-06     1.821e-06    3.22998e-07     20000   
-calo_cluster_70:CaloCluster70Filter:CaloClusterCounterFilter                        3.73e-06      4.346e-06    1.2681e-05     4.28e-06     5.0366e-07      20000   
-calo_cluster_60:CaloCluster60PS:PrescaleEvent                                       1.59e-06     1.89774e-06    1.052e-05     1.84e-06     3.15108e-07     20000   
-calo_cluster_60:CaloCluster60Filter:CaloClusterCounterFilter                        3.81e-06     4.35395e-06   6.2062e-05     4.271e-06    6.70584e-07     20000   
-calo_cluster_50:CaloCluster50PS:PrescaleEvent                                       1.63e-06     1.90594e-06     9.3e-06      1.85e-06     2.89892e-07     20000   
-calo_cluster_50:CaloCluster50Filter:CaloClusterCounterFilter                        3.77e-06     4.38172e-06   6.3283e-05     4.301e-06    6.50639e-07     20000   
-calo_RMC:CaloRMCPS:PrescaleEvent                                                    1.63e-06     1.93938e-06    9.01e-06      1.89e-06     3.32595e-07     20000   
-calo_RMC:CaloRMCFilter:CaloClusterCounterFilter                                     3.77e-06     4.33274e-06    2.351e-05     4.27e-06     5.0496e-07      20000   
-calo_cosmic:CaloCosmicPS:PrescaleEvent                                              1.56e-06     1.83055e-06    9.901e-06     1.79e-06     2.89768e-07     20000   
-calo_cosmic:CaloCosmicFilter:CaloCosmicCalib                                        4.14e-06     4.68882e-06   2.1291e-05     4.62e-06     5.11331e-07     20000   
-calo_NNCE:CaloNNCEPS:PrescaleEvent                                                  1.58e-06     1.86752e-06    1.047e-05     1.821e-06    3.31335e-07     20000   
-calo_NNCE:CaloNNCEEval:CaloNNEval                                                   7.01e-06     8.05198e-06   7.5813e-05     7.84e-06     1.03153e-06     20000   
-calo_NNCE:CaloNNCEFilter:FilterEcalNNTrigger                                        6.03e-06     6.77742e-06   4.2071e-05     6.681e-06    6.66727e-07     20000   
-calo_photon:CaloPhotonPS:PrescaleEvent                                              1.61e-06     1.89829e-06   1.0471e-05     1.86e-06     3.28742e-07     20000   
-calo_photon:CaloPhotonFilter:CaloLikelihood                                         5.33e-06     6.74128e-06   6.7142e-05     5.98e-06     1.86327e-06     20000   
-mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200PS:PrescaleEvent                          1.66e-06     1.99778e-06   1.5511e-05     1.96e-06     3.33193e-07     20000   
-mpr_TrkDe_80m70p_D0200:TrigTimeClusterFinder:TimeClusterFinder                     3.6191e-05     0.001863      0.0268184     0.0011907    0.00216359      20000   
-mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200TCFilter:TimeClusterFilter                 9.3e-06     1.27164e-05   0.000191496    1.272e-05    1.88324e-06     20000   
-mpr_TrkDe_80m70p_D0200:TrigRobustMultiHelixFinder:RobustMultiHelixFinder           1.6671e-05    0.00289428     0.0894149    0.00132315     0.0048011      19849   
-mpr_TrkDe_80m70p_D0200:TrigMprHelixMergerDe:MergeHelices                            1.507e-05    6.30469e-05   0.00115349    3.0951e-05    8.58095e-05     19849   
-mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200HSFilter:HelixFilter                      5.85e-06     2.29093e-05   0.000205567   1.7841e-05    2.01538e-05     19849   
-apr_proton_p150:AprProtonP150PS:PrescaleEvent                                       1.87e-06     3.14018e-06    2.26e-05      3.16e-06     4.8197e-07      20000   
-apr_proton_p150:AprProtonTCFilter:TimeClusterFilter                                 7.881e-06    1.12674e-05   3.3401e-05     1.137e-05    1.4258e-06      20000   
-apr_proton_p150:TrigAprProtonHelixFinder:AgnosticHelixFinder                        9.97e-06     0.000284933    0.0096704    0.000135529   0.000482676     17990   
-apr_proton_p150:TrigAprProtonHelixMerger:MergeHelices                               9.42e-06     2.95761e-05   0.000307239   1.99605e-05   2.66741e-05     17990   
-apr_proton_p150:AprProtonP150HSFilter:HelixFilter                                   5.64e-06     1.95092e-05   0.000150644   1.74405e-05   1.31531e-05     17990   
-apr_proton_p250:AprProtonP250PS:PrescaleEvent                                       1.63e-06     2.83607e-06   1.6301e-05     2.89e-06     5.21984e-07     20000   
-apr_proton_p250:AprProtonP250HSFilter:HelixFilter                                   4.81e-06     7.57431e-06   3.5061e-05     6.95e-06     3.08536e-06     17990   
-apr_proton_p335:AprProtonP335PS:PrescaleEvent                                       1.53e-06     2.09828e-06   1.6421e-05     2.07e-06     3.37368e-07     20000   
-apr_proton_p335:AprProtonP335HSFilter:HelixFilter                                   4.71e-06     5.98646e-06   8.7303e-05     5.631e-06    1.82171e-06     17990   
-apr_Hlx_30:AprHlx30PS:PrescaleEvent                                                 1.51e-06     1.97337e-06   1.5971e-05     1.95e-06     3.01332e-07     20000   
-apr_Hlx_30:AprHlx30TCFilter:TimeClusterFilter                                       7.61e-06     9.87587e-06   0.000179076    9.86e-06     1.5252e-06      20000   
-apr_Hlx_30:TrigAprHelixFinder:AgnosticHelixFinder                                   8.99e-06     8.65085e-05   0.00278003    4.2231e-05    0.000132309     15179   
-apr_Hlx_30:TrigAprHelixMerger:MergeHelices                                          8.771e-06    1.09909e-05   0.000210077    1.043e-05    2.77991e-06     15179   
-apr_Hlx_30:AprHlx30HSFilter:HelixFilter                                             5.11e-06     7.02369e-06   4.1911e-05     5.78e-06     3.79012e-06     15179   
-apr_Hlx_50:AprHlx50PS:PrescaleEvent                                                 1.61e-06     2.16759e-06    1.066e-05     2.12e-06     3.81128e-07     20000   
-apr_Hlx_50:AprHlx50TCFilter:TimeClusterFilter                                       6.95e-06     8.42865e-06    2.054e-05     8.24e-06     9.49514e-07     20000   
-apr_Hlx_50:AprHlx50HSFilter:HelixFilter                                             4.86e-06     5.95833e-06    3.144e-05     5.39e-06     2.01755e-06     15179   
-apr_TrkDe_50_D0200:AprTrkDe50D0200PS:PrescaleEvent                                  1.68e-06     2.06623e-06    8.821e-06     2.03e-06     2.9567e-07      20000   
-apr_TrkDe_50_D0200:AprTrkDe50D0200TCFilter:TimeClusterFilter                        7.03e-06     8.07139e-06   2.3771e-05     7.94e-06     7.55417e-07     20000   
-apr_TrkDe_50_D0200:AprTrkDe50D0200HSFilter:HelixFilter                              5.16e-06     6.04815e-06   3.2861e-05     5.69e-06     1.48568e-06     15179   
-apr_Hlx_50_Hlx_30:AprHlx50Hlx30PS:PrescaleEvent                                     1.61e-06     1.99851e-06    9.79e-06      1.941e-06    3.40708e-07     20000   
-apr_Hlx_50_Hlx_30:AprHlx50Hlx30TCFilter:TimeClusterFilter                           6.54e-06     7.62328e-06   2.2341e-05     7.44e-06     9.14425e-07     20000   
-apr_Hlx_50_Hlx_30:AprHlx50Hlx30HSFilter:MultiHelixFilter                            5.271e-06    6.15196e-06   8.0033e-05     5.81e-06     2.25158e-06     15179   
-apr_TwoTrkDe_50:AprTwoTrkDe50PS:PrescaleEvent                                       1.71e-06     2.10345e-06     9.6e-06      2.07e-06     3.16731e-07     20000   
-apr_TwoTrkDe_50:AprTrkDe50MultiHelixTCFilter:TimeClusterFilter                      6.681e-06    7.69963e-06    1.919e-05     7.58e-06     7.43585e-07     20000   
-apr_TwoTrkDe_50:AprTrkDe50MultiHelixHSFilter:HelixFilter                            4.97e-06     6.10187e-06   0.000116933    5.55e-06     2.24291e-06     15179   
-apr_TwoTrkDe_80m70p_D0200:AprTwoTrkDe80m70pD0200PS:PrescaleEvent                    1.65e-06     1.98176e-06    9.06e-06      1.95e-06     2.8246e-07      20000   
-apr_TwoTrkDe_80m70p_D0200:AprTrkDe80m70pD0200MultiTrkTCFilter:TimeClusterFilter     6.84e-06     7.76644e-06   2.8331e-05     7.64e-06     7.46584e-07     20000   
-apr_TwoTrkDe_80m70p_D0200:AprTrkDe80m70pD0200MultiTrkHSFilter:HelixFilter           5.251e-06    5.97613e-06    2.449e-05     5.77e-06     1.03613e-06     15179   
-apr_TrkUe_80m70p:AprTrkUe80m70pPS:PrescaleEvent                                     1.63e-06     1.97849e-06    8.89e-06      1.95e-06     2.75655e-07     20000   
-apr_TrkUe_80m70p:AprTrkUe80m70pTCFilter:TimeClusterFilter                           6.39e-06     7.3158e-06    0.000201156    7.21e-06     1.54046e-06     20000   
-apr_TrkUe_80m70p:AprTrkUe80m70pHSFilter:HelixFilter                                 4.95e-06     5.74426e-06   2.9301e-05     5.44e-06     1.39531e-06     15179   
-apr_TrkDe_70:AprTrkDe70PS:PrescaleEvent                                             1.68e-06     2.03056e-06    9.801e-06     1.99e-06     3.12257e-07     20000   
-apr_TrkDe_70:AprTrkDe70TCFilter:TimeClusterFilter                                   6.41e-06     7.29367e-06   2.0041e-05     7.15e-06     7.88361e-07     20000   
-apr_TrkDe_70:AprTrkDe70HSFilter:HelixFilter                                         4.85e-06     5.71608e-06   2.8481e-05     5.32e-06     1.72321e-06     15179   
-apr_TrkDe_75:AprTrkDe75PS:PrescaleEvent                                             1.66e-06     2.00756e-06   9.6694e-05     1.97e-06     7.3645e-07      20000   
-apr_TrkDe_75:AprTrkDe75TCFilter:TimeClusterFilter                                   6.351e-06    7.2774e-06    0.000192725    7.121e-06    1.63578e-06     20000   
-apr_TrkDe_75:AprTrkDe75HSFilter:HelixFilter                                         4.68e-06     5.46798e-06    2.466e-05     5.131e-06    1.4799e-06      15179   
-apr_TrkDe_75m70p:AprTrkDe75m70pPS:PrescaleEvent                                     1.64e-06     1.94738e-06   6.5992e-05     1.91e-06     5.3136e-07      20000   
-apr_TrkDe_75m70p:AprTrkDe75m70pTCFilter:TimeClusterFilter                           6.06e-06     7.06126e-06   0.000185646    6.94e-06     2.0091e-06      20000   
-apr_TrkDe_75m70p:AprTrkDe75m70pHSFilter:HelixFilter                                 4.76e-06     5.55742e-06   9.8493e-05     5.241e-06    1.5499e-06      15179   
-apr_TrkDe_80m70p:AprTrkDe80m70pPS:PrescaleEvent                                     1.68e-06     1.99118e-06    8.61e-06      1.96e-06     2.93647e-07     20000   
-apr_TrkDe_80m70p:AprTrkDe80m70pTCFilter:TimeClusterFilter                           6.22e-06     7.17661e-06   1.8941e-05     7.07e-06      7.055e-07      20000   
-apr_TrkDe_80m70p:AprTrkDe80m70pHSFilter:HelixFilter                                 4.76e-06     5.45673e-06   2.9921e-05     5.18e-06     1.24725e-06     15179   
-apr_TrkDe_70_D0200:AprTrkDe70D0200PS:PrescaleEvent                                  1.64e-06     1.95509e-06    8.97e-06      1.93e-06     2.68502e-07     20000   
-apr_TrkDe_70_D0200:AprTrkDe70D0200TCFilter:TimeClusterFilter                        6.42e-06     7.24778e-06    2.25e-05      7.14e-06     6.62419e-07     20000   
-apr_TrkDe_70_D0200:AprTrkDe70D0200HSFilter:HelixFilter                              4.92e-06     5.49561e-06   0.000111034    5.36e-06     1.09821e-06     15179   
-apr_TrkDe_75_D0200:AprTrkDe75D0200PS:PrescaleEvent                                  1.67e-06     1.96558e-06    9.32e-06      1.94e-06     2.69451e-07     20000   
-apr_TrkDe_75_D0200:AprTrkDe75D0200TCFilter:TimeClusterFilter                        6.271e-06    7.17545e-06   0.000196206    7.07e-06     1.99849e-06     20000   
-apr_TrkDe_75_D0200:AprTrkDe75D0200HSFilter:HelixFilter                              4.56e-06     5.15109e-06   8.2552e-05     5.03e-06     9.24928e-07     15179   
-apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200PS:PrescaleEvent                          1.62e-06     1.92794e-06    9.08e-06       1.9e-06     2.90569e-07     20000   
-apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200TCFilter:TimeClusterFilter                6.18e-06     7.06336e-06   0.000194016    6.96e-06     1.48142e-06     20000   
-apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200HSFilter:HelixFilter                      4.78e-06     5.43487e-06   3.2111e-05     5.31e-06     7.09909e-07     15179   
-apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200PS:PrescaleEvent                          1.68e-06     1.9843e-06    1.0251e-05     1.95e-06     3.08498e-07     20000   
-apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200TCFilter:TimeClusterFilter                6.29e-06     7.12688e-06   0.000194356    7.01e-06     1.50168e-06     20000   
-apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200HSFilter:HelixFilter                      4.74e-06     5.30961e-06   1.6841e-05      5.2e-06     6.58831e-07     15179   
-cpr_HlxUe_40:CprHlxUe40PS:PrescaleEvent                                             1.67e-06     2.01349e-06    9.17e-06      1.99e-06      2.649e-07      20000   
-cpr_HlxUe_40:TrigCalTimePeakFinderUe:CalTimePeakFinder                              1.097e-05    1.49023e-05   0.000146754    1.279e-05    7.02032e-06     20000   
-cpr_HlxUe_40:CprHlxUe40TCFilter:TimeClusterFilter                                   7.16e-06     8.15678e-06   9.5733e-05     7.96e-06     9.87606e-07     20000   
-cpr_HlxDe_50:CprHlxDe50PS:PrescaleEvent                                              1.7e-06     2.05548e-06   1.7181e-05     2.01e-06     3.06458e-07     20000   
-cpr_HlxDe_50:TrigCalTimePeakFinder:CalTimePeakFinder                                 8.7e-06     1.17398e-05   0.000136894    9.661e-06    6.54876e-06     20000   
-cpr_HlxDe_50:CprHlxDe50TCFilter:TimeClusterFilter                                    6.8e-06     7.71856e-06   7.0953e-05     7.49e-06      9.107e-07      20000   
-cpr_TrkDe_50_D0200:CprTrkDe50D0200PS:PrescaleEvent                                  1.75e-06     2.0758e-06    1.0751e-05     2.03e-06     3.16526e-07     20000   
-cpr_TrkDe_50_D0200:CprTrkDe50D0200TCFilter:TimeClusterFilter                        6.92e-06     7.75481e-06   2.4351e-05     7.56e-06     7.81354e-07     20000   
-cpr_TrkDe_70:CprTrkDe70PS:PrescaleEvent                                             1.67e-06     1.95294e-06    9.85e-06      1.92e-06     2.91972e-07     20000   
-cpr_TrkDe_70:CprTrkDe70TCFilter:TimeClusterFilter                                   6.59e-06     7.34186e-06   2.3401e-05    7.2155e-06    7.0444e-07      20000   
-cpr_TrkDe_75:CprTrkDe75PS:PrescaleEvent                                             1.65e-06     1.96825e-06    8.27e-06      1.94e-06     2.79066e-07     20000   
-cpr_TrkDe_75:CprTrkDe75TCFilter:TimeClusterFilter                                   6.36e-06     7.06876e-06   2.2891e-05     6.96e-06     6.8251e-07      20000   
-cpr_TrkDe_75m70p:CprTrkDe75m70pPS:PrescaleEvent                                     1.591e-06    1.85738e-06    8.45e-06      1.83e-06     2.66978e-07     20000   
-cpr_TrkDe_75m70p:CprTrkDe75m70pTCFilter:TimeClusterFilter                           6.471e-06    7.29459e-06   3.9391e-05     7.18e-06     7.16041e-07     20000   
-cpr_TrkDe_80m70p:CprTrkDe80m70pPS:PrescaleEvent                                     1.64e-06     1.9083e-06     8.76e-06      1.88e-06     2.68479e-07     20000   
-cpr_TrkDe_80m70p:CprTrkDe80m70pTCFilter:TimeClusterFilter                           6.24e-06     6.99175e-06    2.122e-05     6.89e-06     6.59081e-07     20000   
-cpr_TrkDe_70_D0200:CprTrkDe70D0200PS:PrescaleEvent                                  1.65e-06     1.91461e-06    1.756e-05     1.89e-06     2.82749e-07     20000   
-cpr_TrkDe_70_D0200:CprTrkDe70D0200TCFilter:TimeClusterFilter                         6.2e-06     6.90619e-06   2.5321e-05      6.8e-06     6.88791e-07     20000   
-cpr_TrkDe_75_D0200:CprTrkDe75D0200PS:PrescaleEvent                                  1.62e-06     1.86937e-06   1.5611e-05     1.84e-06     2.59407e-07     20000   
-cpr_TrkDe_75_D0200:CprTrkDe75D0200TCFilter:TimeClusterFilter                        6.27e-06     6.94901e-06    1.874e-05     6.85e-06     6.10169e-07     20000   
-cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200PS:PrescaleEvent                          1.67e-06     1.92753e-06    1.679e-05      1.9e-06     2.8326e-07      20000   
-cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200TCFilter:TimeClusterFilter                 6.2e-06     6.88606e-06    2.226e-05     6.78e-06     6.59395e-07     20000   
-cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200PS:PrescaleEvent                          1.69e-06     1.99716e-06    1.454e-05     1.97e-06     2.89608e-07     20000   
-cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200TCFilter:TimeClusterFilter                6.24e-06     6.8973e-06     1.778e-05     6.801e-06    6.14745e-07     20000   
-tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiPS:PrescaleEvent                              1.67e-06     1.95099e-06   1.0831e-05     1.92e-06     2.92091e-07     20000   
-tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiTCFilter:TimeClusterFilter                     7.6e-06     9.08535e-06   0.000325719    8.501e-06    8.92111e-06     20000   
-tpr_HlxDe_30p_IPAPhi:TrigHelixFinder:RobustHelixFinder                              9.38e-06     0.000836844    0.0161915    0.000426092   0.00115778      19849   
-tpr_HlxDe_30p_IPAPhi:TrigHelixMergerDe:MergeHelices                                 9.55e-06     1.37573e-05   6.0772e-05     1.334e-05    2.05677e-06     19849   
-tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiHSFilter:HelixFilter                          5.601e-06    7.20978e-06   3.2651e-05     6.78e-06     2.1021e-06      19849   
-tpr_HlxDe_30p_IPA:TprHlxDe30pIPAPS:PrescaleEvent                                    1.71e-06     2.53142e-06    9.301e-06     2.48e-06     3.76992e-07     20000   
-tpr_HlxDe_30p_IPA:TprHlxDe30pIPATCFilter:TimeClusterFilter                          6.841e-06    9.88486e-06   0.000199256    9.67e-06     2.57039e-06     20000   
-tpr_HlxDe_30p_IPA:TprHlxDe30pIPAHSFilter:HelixFilter                                5.07e-06     6.1604e-06    2.2121e-05     5.87e-06     1.3969e-06      19849   
-tpr_HlxUe_50m30p:TprHlxUe50m30pPS:PrescaleEvent                                     1.67e-06     2.10694e-06    8.39e-06      2.07e-06     2.99311e-07     20000   
-tpr_HlxUe_50m30p:TrigTimeClusterFinderUe:TimeClusterFinder                         3.3081e-05    0.00185344     0.0286426    0.00117623    0.00215172      20000   
-tpr_HlxUe_50m30p:TprHlxUe50m30pTCFilter:TimeClusterFilter                           7.62e-06     1.1243e-05    0.000200976   1.1211e-05    2.77099e-06     20000   
-tpr_HlxUe_50m30p:TrigHelixFinderUe:RobustHelixFinder                                8.36e-06     0.000703689    0.0160292    0.000352026   0.000988288     19822   
-tpr_HlxUe_50m30p:TrigHelixMergerUe:MergeHelices                                     9.361e-06    1.36418e-05   0.000211596    1.326e-05    3.41673e-06     19822   
-tpr_HlxUe_50m30p:TprHlxUe50m30pHSFilter:HelixFilter                                 5.421e-06    7.39542e-06   4.5671e-05     6.65e-06     2.95384e-06     19822   
-tpr_HlxDe_70m50p:TprHlxDe70m50pPS:PrescaleEvent                                     1.89e-06     2.82438e-06   5.2982e-05     2.82e-06     5.47809e-07     20000   
-tpr_HlxDe_70m50p:TprHlxDe70m50pTCFilter:TimeClusterFilter                           6.39e-06     1.00257e-05   0.000215326    9.78e-06     5.42646e-06     20000   
-tpr_HlxDe_70m50p:TprHlxDe70m50pHSFilter:HelixFilter                                 5.18e-06     6.59037e-06   3.6951e-05     6.05e-06     2.1685e-06      19849   
-tpr_TrkDe_50_D0200:TprTrkDe50D0200PS:PrescaleEvent                                  1.69e-06     2.25178e-06   7.1292e-05     2.22e-06     5.71073e-07     20000   
-tpr_TrkDe_50_D0200:TprTrkDe50D0200TCFilter:TimeClusterFilter                        6.811e-06    8.80011e-06   0.000213326     8.4e-06     6.55176e-06     20000   
-tpr_TrkDe_50_D0200:TprTrkDe50D0200HSFilter:HelixFilter                              5.37e-06     6.56356e-06   3.0771e-05     6.08e-06     1.84705e-06     19930   
-tpr_TrkDe_80m70p:TprTrkDe80m70pPS:PrescaleEvent                                     1.71e-06     2.12663e-06    1.013e-05     2.05e-06     3.85365e-07     20000   
-tpr_TrkDe_80m70p:TprTrkDe80m70pTCFilter:TimeClusterFilter                           6.67e-06     8.38026e-06   0.000206986    7.81e-06     6.9475e-06      20000   
-tpr_TrkDe_80m70p:TprTrkDe80m70pHSFilter:HelixFilter                                 4.86e-06     5.91668e-06    2.746e-05     5.501e-06    1.72202e-06     19849   
-tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200PS:PrescaleEvent                          1.67e-06     2.03684e-06    9.94e-06        2e-06      2.91769e-07     20000   
-tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200TCFilter:TimeClusterFilter                6.36e-06     7.98016e-06   0.000205736    7.45e-06     7.37809e-06     20000   
-tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200HSFilter:HelixFilter                      4.961e-06    5.72426e-06   2.3781e-05     5.511e-06    1.01656e-06     19849   
-[art]:TriggerResults:TriggerResultInserter                                          3.53e-06     4.04028e-06   1.8031e-05     3.99e-06     3.75249e-07     20000   
-apr_proton_p150:AprProtonP150TriggerInfoMerger:MergeTriggerInfo                    1.9001e-05    2.19461e-05   9.1823e-05     2.163e-05    1.97212e-06     11394   
-mpr_TrkDe_80m70p_D0200:TrigMprKSFDe:LoopHelixFit                                   0.000153365   0.00644995     0.0377808    0.00520624    0.00473452      9860    
-mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200KSFilter:KalSeedFilter                    8.23e-06     1.87784e-05   8.2883e-05     1.742e-05    6.86334e-06     9860    
-apr_TC_calo:AprTCCaloTriggerInfoMerger:MergeTriggerInfo                            1.8761e-05    2.00098e-05    3.036e-05     1.976e-05    1.17251e-06     2078    
-calo_cluster_60:CaloCluster60TriggerInfoMerger:MergeTriggerInfo                     1.008e-05    1.43929e-05   2.9501e-05     1.464e-05    2.96766e-06     1376    
-calo_cluster_50:CaloCluster50TriggerInfoMerger:MergeTriggerInfo                      9.6e-06     1.50546e-05   2.9511e-05    1.51955e-05   3.32814e-06     3536    
-cpr_HlxUe_40:TrigCalHelixFinderUe:CalHelixFinder                                   2.1941e-05    0.00011744    0.00119326    8.0153e-05    0.000107539     1603    
-cpr_HlxUe_40:TrigCalHelixMergerUe:MergeHelices                                      1.021e-05    1.21552e-05   0.000110803   1.1881e-05    2.75329e-06     1603    
-cpr_HlxUe_40:CprHlxUe40HSFilter:HelixFilter                                          5.3e-06     6.44657e-06   2.6861e-05     6.05e-06     2.0416e-06      1603    
-cpr_HlxDe_50:TrigCalHelixFinderDe:CalHelixFinder                                    1.938e-05    0.000117309   0.00123449    7.94475e-05   0.000114901     1694    
-cpr_HlxDe_50:TrigCalHelixMergerDe:MergeHelices                                      9.97e-06     1.19005e-05   2.6211e-05    1.1551e-05    1.41079e-06     1694    
-cpr_HlxDe_50:CprHlxDe50HSFilter:HelixFilter                                         5.68e-06     6.94956e-06   2.9651e-05     6.381e-06    2.1951e-06      1694    
-cpr_TrkDe_50_D0200:CprTrkDe50D0200HSFilter:HelixFilter                              5.231e-06    6.20488e-06   1.9601e-05     5.86e-06     1.3894e-06      1694    
-cpr_TrkDe_70:CprTrkDe70HSFilter:HelixFilter                                         4.99e-06     5.86334e-06   2.3361e-05    5.4705e-06    1.59561e-06     1694    
-cpr_TrkDe_75:CprTrkDe75HSFilter:HelixFilter                                         4.68e-06     5.53591e-06   1.7621e-05     5.26e-06     1.1747e-06      1694    
-cpr_TrkDe_75m70p:CprTrkDe75m70pHSFilter:HelixFilter                                 4.89e-06     5.63455e-06    1.669e-05     5.39e-06     1.07158e-06     1694    
-cpr_TrkDe_80m70p:CprTrkDe80m70pHSFilter:HelixFilter                                 4.96e-06     5.70753e-06   1.5841e-05     5.47e-06     9.95155e-07     1694    
-cpr_TrkDe_70_D0200:CprTrkDe70D0200HSFilter:HelixFilter                              4.83e-06     5.46131e-06    1.46e-05      5.27e-06     8.03492e-07     1694    
-cpr_TrkDe_75_D0200:CprTrkDe75D0200HSFilter:HelixFilter                               4.8e-06     5.45604e-06   1.4291e-05     5.26e-06     8.69013e-07     1694    
-cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200HSFilter:HelixFilter                      5.09e-06     5.88757e-06    1.298e-05     5.711e-06    8.15109e-07     1694    
-cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200HSFilter:HelixFilter                      4.93e-06     5.52395e-06   1.2211e-05     5.36e-06     7.59212e-07     1694    
-tpr_HlxDe_70m50p:TprHlxDe70m50pTriggerInfoMerger:MergeTriggerInfo                  1.5071e-05    1.91354e-05   3.1031e-05    1.9881e-05    2.19375e-06      846    
-tpr_TrkDe_50_D0200:TrigKSFDe:LoopHelixFit                                          0.000168066   0.00133272    0.00496621    0.00122678    0.000704665     1067    
-tpr_TrkDe_50_D0200:TprTrkDe50D0200KSFilter:KalSeedFilter                            8.25e-06     1.28005e-05    2.33e-05     1.3581e-05    2.75232e-06     1067    
-apr_proton_p250:AprProtonP250TriggerInfoMerger:MergeTriggerInfo                     1.574e-05    1.77835e-05   2.5821e-05    1.7641e-05    1.02951e-06     1252    
-apr_proton_p335:AprProtonP335TriggerInfoMerger:MergeTriggerInfo                     1.473e-05    1.65151e-05   3.6731e-05    1.6271e-05    1.61996e-06      301    
-apr_Hlx_30:AprHlx30TriggerInfoMerger:MergeTriggerInfo                               1.611e-05    1.97565e-05   3.9141e-05     1.93e-05     1.65113e-06     1358    
-apr_Hlx_50:AprHlx50TriggerInfoMerger:MergeTriggerInfo                              1.3391e-05    1.57666e-05   3.0241e-05    1.5581e-05    1.39539e-06      798    
-apr_TrkDe_50_D0200:TrigAprKSF:LoopHelixFit                                         0.000150345   0.00105639     0.0046471    0.000896728   0.000799896      618    
-apr_TrkDe_50_D0200:AprTrkDe50D0200KSFilter:KalSeedFilter                            7.84e-06     1.1196e-05    3.2841e-05     9.806e-06    2.8843e-06       618    
-apr_TrkDe_50_D0200:AprTrkDe50D0200TriggerInfoMerger:MergeTriggerInfo                2.073e-05    2.19992e-05   2.5921e-05    2.1911e-05    8.12598e-07      101    
-apr_TrkDe_70:AprTrkDe70KSFilter:KalSeedFilter                                       5.02e-06     7.55809e-06    1.672e-05     6.32e-06     2.31466e-06      466    
-tpr_TrkDe_50_D0200:TprTrkDe50D0200TriggerInfoMerger:MergeTriggerInfo               2.0381e-05    2.18517e-05   2.7631e-05    2.1731e-05    9.98814e-07      156    
-tpr_HlxUe_50m30p:TprHlxUe50m30pTriggerInfoMerger:MergeTriggerInfo                  1.8771e-05    2.14938e-05   3.4431e-05    2.1351e-05    1.26388e-06     1080    
-apr_TrkUe_80m70p:TrigAprUeKSF:LoopHelixFit                                         0.000149475   0.000823659   0.00549109    0.000629388   0.000704957      382    
-apr_TrkUe_80m70p:AprTrkUe80m70pKSFilter:KalSeedFilter                               7.351e-06    9.5266e-06    1.8761e-05    8.9105e-06    1.87284e-06      382    
-apr_TrkDe_75:AprTrkDe75KSFilter:KalSeedFilter                                       4.54e-06     5.90552e-06    1.293e-05     5.36e-06     1.47726e-06      410    
-apr_TrkDe_75m70p:AprTrkDe75m70pKSFilter:KalSeedFilter                               4.47e-06     5.90256e-06   1.3081e-05     5.35e-06     1.38662e-06      440    
-apr_TrkDe_80m70p:AprTrkDe80m70pKSFilter:KalSeedFilter                                4.6e-06     5.65675e-06   1.1631e-05      5.2e-06     1.20961e-06      358    
-tpr_TrkDe_80m70p:TprTrkDe80m70pKSFilter:KalSeedFilter                               5.32e-06     8.12099e-06    1.911e-05     8.701e-06    2.47986e-06      557    
-tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200KSFilter:KalSeedFilter                    4.85e-06     7.32346e-06   1.6921e-05     7.781e-06    1.8901e-06       349    
-mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200TriggerInfoMerger:MergeTriggerInfo       2.2031e-05    2.36897e-05   3.3361e-05    2.3281e-05    1.4401e-06       131    
-calo_cluster_80:CaloCluster80TriggerInfoMerger:MergeTriggerInfo                     1.432e-05    1.64764e-05   6.6662e-05    1.5351e-05    3.56129e-06      285    
-calo_cluster_75:CaloCluster75TriggerInfoMerger:MergeTriggerInfo                     1.152e-05    1.43111e-05    2.652e-05    1.34255e-05   2.43824e-06      440    
-calo_cluster_70:CaloCluster70TriggerInfoMerger:MergeTriggerInfo                    1.1321e-05    1.41643e-05   2.4421e-05    1.3151e-05    2.4218e-06       653    
-tpr_TrkDe_50_D0200:TrigHelixFinder:RobustHelixFinder                                8.58e-06     3.82558e-05   0.000207746   2.7821e-05    4.61016e-05      81     
-tpr_TrkDe_50_D0200:TrigHelixMergerDe:MergeHelices                                   9.681e-06    1.28234e-05    2.263e-05     1.277e-05    1.72229e-06      81     
-calo_photon:CaloPhotonTriggerInfoMerger:MergeTriggerInfo                            1.109e-05    1.48579e-05    2.401e-05    1.4941e-05    1.4575e-06       356    
-tpr_HlxDe_30p_IPA:TprHlxDe30pIPATriggerInfoMerger:MergeTriggerInfo                  1.596e-05    2.01516e-05   2.7891e-05    2.0621e-05    1.84383e-06      367    
-apr_TrkDe_70:TrigAprKSF:LoopHelixFit                                               0.000146695   0.000884803   0.00600286    0.000631194   0.000766965      158    
-cpr_HlxDe_50:CprHlxDe50TriggerInfoMerger:MergeTriggerInfo                          1.9521e-05    2.09474e-05   2.5741e-05    2.0676e-05    1.06574e-06      72     
-cpr_TrkDe_50_D0200:TrigCalSeedFitDe:LoopHelixFit                                   0.000185406   0.00105202    0.00347622    0.00110745    0.000742501      69     
-cpr_TrkDe_50_D0200:CprTrkDe50D0200KSFilter:KalSeedFilter                            8.92e-06     1.21253e-05    1.782e-05     1.116e-05    2.33004e-06      69     
-cpr_TrkDe_70:CprTrkDe70KSFilter:KalSeedFilter                                       5.29e-06     7.46117e-06    1.448e-05     6.09e-06     2.17069e-06      53     
-cpr_TrkDe_75:CprTrkDe75KSFilter:KalSeedFilter                                       5.07e-06     6.93015e-06    1.333e-05     5.795e-06    1.81868e-06      48     
-cpr_TrkDe_75m70p:CprTrkDe75m70pKSFilter:KalSeedFilter                               5.17e-06     6.98273e-06    1.079e-05     6.105e-06    1.5325e-06       48     
-cpr_TrkDe_80m70p:CprTrkDe80m70pKSFilter:KalSeedFilter                               5.05e-06     6.72024e-06    9.77e-06     6.0055e-06    1.39776e-06      50     
-cpr_TrkDe_70_D0200:CprTrkDe70D0200KSFilter:KalSeedFilter                            4.82e-06     6.49557e-06    9.161e-06     5.71e-06     1.35058e-06      30     
-cpr_TrkDe_75_D0200:CprTrkDe75D0200KSFilter:KalSeedFilter                            5.38e-06     6.91683e-06    9.76e-06      6.041e-06    1.42121e-06      29     
-cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200KSFilter:KalSeedFilter                    5.28e-06     6.7473e-06     9.411e-06     5.78e-06     1.46655e-06      30     
-cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200KSFilter:KalSeedFilter                    5.19e-06     6.65223e-06    9.01e-06     5.5855e-06    1.42819e-06      30     
-tpr_TrkDe_80m70p:TrigKSFDe:LoopHelixFit                                            0.000176715   0.000936996   0.00301747    0.000738474   0.000604943      47     
-tpr_TrkDe_80m70p:TprTrkDe80m70pTriggerInfoMerger:MergeTriggerInfo                   1.861e-05    2.15426e-05    2.344e-05    2.1601e-05    1.67097e-06       5     
-tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiTriggerInfoMerger:MergeTriggerInfo           2.0261e-05    2.19162e-05   2.6811e-05    2.1721e-05    1.1067e-06       82     
-apr_TrkDe_70_D0200:AprTrkDe70D0200KSFilter:KalSeedFilter                            4.77e-06     5.94706e-06    1.141e-05     5.36e-06     1.39553e-06      133    
-apr_TrkDe_75_D0200:AprTrkDe75D0200KSFilter:KalSeedFilter                            4.64e-06     5.73578e-06    1.167e-05     5.18e-06     1.34956e-06      113    
-apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200KSFilter:KalSeedFilter                    4.57e-06     6.0213e-06     1.617e-05    5.3005e-06    1.78597e-06      128    
-apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200KSFilter:KalSeedFilter                    4.64e-06     6.17529e-06   1.2311e-05     5.53e-06     1.5667e-06       93     
-calo_RMC:CaloRMCTriggerInfoMerger:MergeTriggerInfo                                 1.1811e-05    1.27067e-05    1.642e-05     1.25e-05     7.87014e-07      41     
-calo_NNCE:CaloNNCETriggerInfoMerger:MergeTriggerInfo                               1.1931e-05    1.27627e-05   1.4001e-05    1.26605e-05   5.79079e-07      32     
-apr_Hlx_50_Hlx_30:AprHlx50Hlx30TriggerInfoMerger:MergeTriggerInfo                   1.76e-05     1.9908e-05    2.3851e-05     1.987e-05    1.40499e-06      20     
-apr_TwoTrkDe_50:AprTrkDe50MultiHelixKSFilter:KalSeedFilter                          5.801e-06    8.46242e-06    1.457e-05     6.63e-06     2.83788e-06      33     
-cpr_TrkDe_50_D0200:CprTrkDe50D0200TriggerInfoMerger:MergeTriggerInfo               2.0561e-05    2.16331e-05    2.356e-05    2.1541e-05     6.643e-07       17     
-apr_TwoTrkDe_50:TrigAprKSF:LoopHelixFit                                            0.000979999   0.00123857    0.00149714    0.00123857    0.000258572       2     
-apr_TwoTrkDe_80m70p_D0200:AprTrkDe80m70pD0200MultiTrkKSFilter:KalSeedFilter          5.6e-06     6.17778e-06    7.45e-06      5.98e-06     5.20999e-07       9     
-apr_TrkDe_70:AprTrkDe70TriggerInfoMerger:MergeTriggerInfo                           1.852e-05    2.06148e-05    2.271e-05    2.11805e-05   1.56482e-06      14     
-apr_TrkDe_75:AprTrkDe75TriggerInfoMerger:MergeTriggerInfo                           1.732e-05    1.92983e-05   2.0661e-05    1.95655e-05   1.16892e-06       8     
-apr_TrkDe_75m70p:AprTrkDe75m70pTriggerInfoMerger:MergeTriggerInfo                   1.63e-05     1.73195e-05   1.9211e-05    1.70305e-05   9.24073e-07       8     
-apr_TrkDe_80m70p:AprTrkDe80m70pTriggerInfoMerger:MergeTriggerInfo                  1.6571e-05    1.77508e-05   1.9111e-05    1.7501e-05    8.79072e-07       6     
-tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200TriggerInfoMerger:MergeTriggerInfo       1.8221e-05    1.8221e-05    1.8221e-05    1.8221e-05         0            1     
-cpr_TrkDe_70:CprTrkDe70TriggerInfoMerger:MergeTriggerInfo                          1.7371e-05    1.8367e-05     1.924e-05     1.847e-05    7.86754e-07       6     
-cpr_TrkDe_75:CprTrkDe75TriggerInfoMerger:MergeTriggerInfo                          1.5791e-05    1.6387e-05     1.68e-05      1.657e-05    4.31769e-07       3     
-cpr_TrkDe_75m70p:CprTrkDe75m70pTriggerInfoMerger:MergeTriggerInfo                   1.61e-05     1.69703e-05   1.7871e-05     1.694e-05    7.23326e-07       3     
-cpr_TrkDe_70_D0200:CprTrkDe70D0200TriggerInfoMerger:MergeTriggerInfo                1.705e-05    1.78787e-05    1.923e-05    1.78505e-05   7.31436e-07       6     
-cpr_TrkDe_75_D0200:CprTrkDe75D0200TriggerInfoMerger:MergeTriggerInfo                1.588e-05    1.75033e-05    2.056e-05     1.607e-05    2.16278e-06       3     
-cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200TriggerInfoMerger:MergeTriggerInfo        1.58e-05     1.59237e-05    1.601e-05    1.5961e-05    8.97045e-08       3     
-apr_TrkDe_70_D0200:AprTrkDe70D0200TriggerInfoMerger:MergeTriggerInfo                1.675e-05    1.89628e-05    2.379e-05    1.76555e-05   2.88341e-06       4     
-apr_TrkDe_75_D0200:AprTrkDe75D0200TriggerInfoMerger:MergeTriggerInfo                1.616e-05    1.68303e-05   1.7231e-05     1.71e-05     4.77005e-07       3     
-apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200TriggerInfoMerger:MergeTriggerInfo        1.625e-05    1.70503e-05    1.764e-05    1.7261e-05    5.86691e-07       3     
-apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200TriggerInfoMerger:MergeTriggerInfo        1.651e-05    1.7135e-05     1.776e-05    1.7135e-05     6.25e-07         2     
-cpr_TrkDe_70:TrigCalSeedFitDe:LoopHelixFit                                         0.000264388   0.000945554   0.00148443    0.00108784    0.000508142       3     
-apr_TrkUe_80m70p:AprTrkUe80m70pTriggerInfoMerger:MergeTriggerInfo                  2.0721e-05    3.57441e-05   0.000121474    2.13e-05     3.50057e-05       7     
-apr_TwoTrkDe_50:AprTrkDe50MultiHelixTriggerInfoMerger:MergeTriggerInfo             2.0231e-05    2.03305e-05    2.043e-05    2.03305e-05    9.95e-08         2     
+source:RootInput(read)                                                             8.1914e-05    0.000112545   0.000336063   0.000109894   1.73083e-05     20000   
+lumiStream:Prefetch:PrefetchDAQData                                                0.000132436   0.000732652   0.00382454     0.0005989    0.000466764     20000   
+lumiStream:LumiStreamPS:PrescaleEvent                                               2.66e-06     3.11888e-06    2.006e-05     3.09e-06     3.81578e-07     20000   
+lumiStream:CaloHitMakerFast:CaloHitMakerFast                                       2.5392e-05    0.000122118   0.000548724   0.000103994   6.79061e-05     20000   
+lumiStream:CaloClusterFast:CaloClusterFast                                          8.47e-06     5.98878e-05   0.000357205   4.85865e-05   4.00726e-05     20000   
+lumiStream:TrigMakeSD:StrawDigisFromArtdaqFragments                                 8.001e-06    9.03709e-06   0.000137066    8.95e-06     1.12628e-06     20000   
+lumiStream:TrigMakeSH:StrawHitReco                                                  1.477e-05    0.00014993     0.644778     9.8764e-05    0.00455896      20000   
+lumiStream:TrigMakePH:CombineStrawHits                                              8.25e-06     8.05564e-05   0.00069833    6.32525e-05   6.15457e-05     20000   
+lumiStream:TrigFlagPH:DeltaFinder                                                  1.9721e-05     0.0002987    0.00469081    0.000190768   0.000340013     20000   
+lumiStream:TrigTZClusterFinder:TZClusterFinder                                     1.7851e-05    9.13818e-05   0.000691477   6.71475e-05   7.36242e-05     20000   
+lumiStream:LumiBuffer:LumiStreamFilter                                             3.4842e-05    3.75244e-05   0.000380347   3.6962e-05    3.39224e-06     20000   
+calo_N0Source:CaloN0SourcePS:PrescaleEvent                                          2.53e-06     3.09649e-06    1.127e-05     3.05e-06     4.03237e-07     20000   
+minBias_CDCount:MinBiasCDCountPS:PrescaleEvent                                      1.61e-06     1.92419e-06    9.011e-06     1.89e-06     2.77794e-07     20000   
+minBias_SDCount:MinBiasSDCountPS:PrescaleEvent                                      1.48e-06     1.77478e-06    1.291e-05     1.73e-06     3.03161e-07     20000   
+cst_CosmicTrackSeed:CstCosmicTrackSeedPS:PrescaleEvent                              1.45e-06     1.73597e-06    1.032e-05     1.69e-06     2.72758e-07     20000   
+apr_TC_calo:AprTCCaloPS:PrescaleEvent                                               1.49e-06     1.72845e-06    1.703e-05     1.69e-06     2.99282e-07     20000   
+apr_TC_calo:AprTCCaloTCFilter:TimeClusterFilter                                    1.0431e-05    1.18532e-05   6.6733e-05     1.171e-05    9.63978e-07     20000   
+apr_TC:AprTCPS:PrescaleEvent                                                        1.63e-06     1.96234e-06    9.03e-06      1.91e-06     3.28275e-07     20000   
+cst_TimeCluster:CstTimeClusterPS:PrescaleEvent                                      1.57e-06     1.83653e-06    8.21e-06       1.8e-06     2.72655e-07     20000   
+calo_cluster_80:CaloCluster80PS:PrescaleEvent                                       1.47e-06     1.71563e-06    9.831e-06     1.68e-06     2.5216e-07      20000   
+calo_cluster_80:CaloCluster80Filter:CaloClusterCounterFilter                        4.931e-06    5.68926e-06   2.2761e-05     5.61e-06     6.01819e-07     20000   
+calo_cluster_75:CaloCluster75PS:PrescaleEvent                                       1.58e-06     1.85188e-06    9.411e-06     1.81e-06     3.03304e-07     20000   
+calo_cluster_75:CaloCluster75Filter:CaloClusterCounterFilter                        3.911e-06    4.48093e-06   1.2841e-05     4.411e-06    5.07989e-07     20000   
+calo_cluster_70:CaloCluster70PS:PrescaleEvent                                       1.56e-06     1.84725e-06    9.43e-06      1.79e-06     2.82275e-07     20000   
+calo_cluster_70:CaloCluster70Filter:CaloClusterCounterFilter                        3.69e-06     4.25494e-06    1.251e-05     4.181e-06    4.93719e-07     20000   
+calo_cluster_60:CaloCluster60PS:PrescaleEvent                                       1.53e-06     1.79185e-06    8.981e-06     1.73e-06     2.90115e-07     20000   
+calo_cluster_60:CaloCluster60Filter:CaloClusterCounterFilter                        3.83e-06     4.37115e-06   8.5113e-05     4.291e-06    7.57542e-07     20000   
+calo_cluster_50:CaloCluster50PS:PrescaleEvent                                       1.49e-06     1.75898e-06    1.082e-05     1.69e-06     3.02501e-07     20000   
+calo_cluster_50:CaloCluster50Filter:CaloClusterCounterFilter                        3.67e-06     4.20086e-06    1.567e-05     4.121e-06    4.8976e-07      20000   
+calo_RMC:CaloRMCPS:PrescaleEvent                                                     1.6e-06     1.87169e-06   4.1262e-05     1.81e-06     4.31065e-07     20000   
+calo_RMC:CaloRMCFilter:CaloClusterCounterFilter                                      3.7e-06     4.29845e-06   5.6922e-05     4.22e-06     6.09554e-07     20000   
+calo_cosmic:CaloCosmicPS:PrescaleEvent                                              1.53e-06     1.79034e-06    8.09e-06      1.75e-06     2.58833e-07     20000   
+calo_cosmic:CaloCosmicFilter:CaloCosmicCalib                                         4.1e-06     4.62153e-06   2.4261e-05     4.551e-06    5.40813e-07     20000   
+calo_NNCE:CaloNNCEPS:PrescaleEvent                                                   1.5e-06     1.73383e-06   1.2721e-05     1.69e-06     3.03004e-07     20000   
+calo_NNCE:CaloNNCEEval:CaloNNEval                                                   6.71e-06     7.7438e-06    9.0044e-05     7.551e-06    1.15015e-06     20000   
+calo_NNCE:CaloNNCEFilter:FilterEcalNNTrigger                                        5.96e-06     6.7072e-06    4.0322e-05     6.63e-06     6.66629e-07     20000   
+calo_photon:CaloPhotonPS:PrescaleEvent                                              1.55e-06     1.82265e-06   1.2451e-05     1.781e-06    2.92717e-07     20000   
+calo_photon:CaloPhotonFilter:CaloLikelihood                                         5.231e-06    6.50338e-06   3.2512e-05     5.85e-06     1.6251e-06      20000   
+mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200PS:PrescaleEvent                          1.64e-06     1.90653e-06    9.92e-06      1.88e-06     2.5269e-07      20000   
+mpr_TrkDe_80m70p_D0200:TrigTimeClusterFinder:TimeClusterFinder                     3.5732e-05    0.00184139     0.0266058    0.00117682    0.00214103      20000   
+mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200TCFilter:TimeClusterFilter                 9.5e-06     1.24367e-05   0.000201098    1.249e-05    1.82451e-06     20000   
+mpr_TrkDe_80m70p_D0200:TrigRobustMultiHelixFinder:RobustMultiHelixFinder           1.4361e-05    0.00277936     0.0846464    0.00126736    0.00461486      19849   
+mpr_TrkDe_80m70p_D0200:TrigMprHelixMergerDe:MergeHelices                           1.5101e-05    6.13557e-05   0.00117619    3.0091e-05    8.38327e-05     19849   
+mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200HSFilter:HelixFilter                      5.83e-06     2.11328e-05   0.000182297   1.6611e-05    1.80286e-05     19849   
+apr_proton_p150:AprProtonP150PS:PrescaleEvent                                       1.85e-06     3.07795e-06    2.215e-05     3.12e-06     4.96423e-07     20000   
+apr_proton_p150:AprProtonTCFilter:TimeClusterFilter                                 7.86e-06     1.12335e-05   3.6502e-05    1.1381e-05    1.41948e-06     20000   
+apr_proton_p150:TrigAprProtonHelixFinder:AgnosticHelixFinder                        9.88e-06     0.000269526   0.00902349    0.00012885    0.000461183     17990   
+apr_proton_p150:TrigAprProtonHelixMerger:MergeHelices                               9.59e-06     2.93785e-05   0.000313882   1.9781e-05    2.66962e-05     17990   
+apr_proton_p150:AprProtonP150HSFilter:HelixFilter                                   5.381e-06    1.79246e-05   0.000154197   1.60805e-05   1.1736e-05      17990   
+apr_proton_p250:AprProtonP250PS:PrescaleEvent                                       1.59e-06     2.75909e-06    1.065e-05     2.83e-06     5.09561e-07     20000   
+apr_proton_p250:AprProtonP250HSFilter:HelixFilter                                   4.75e-06     7.44742e-06   3.1561e-05     6.95e-06     2.84087e-06     17990   
+apr_proton_p335:AprProtonP335PS:PrescaleEvent                                       1.42e-06     1.97106e-06   2.3761e-05     1.95e-06     3.61186e-07     20000   
+apr_proton_p335:AprProtonP335HSFilter:HelixFilter                                   4.77e-06     6.06534e-06   2.7881e-05     5.77e-06     1.4704e-06      17990   
+apr_Hlx_30:AprHlx30PS:PrescaleEvent                                                 1.45e-06     1.8542e-06    1.7271e-05     1.83e-06     3.01884e-07     20000   
+apr_Hlx_30:AprHlx30TCFilter:TimeClusterFilter                                       7.05e-06     9.47468e-06   0.000191887     9.5e-06     1.65012e-06     20000   
+apr_Hlx_30:TrigAprHelixFinder:AgnosticHelixFinder                                   9.351e-06    8.42003e-05   0.00276349    4.1482e-05    0.000128836     15179   
+apr_Hlx_30:TrigAprHelixMerger:MergeHelices                                          8.91e-06     1.10615e-05   0.000119425    1.054e-05    1.86164e-06     15179   
+apr_Hlx_30:AprHlx30HSFilter:HelixFilter                                             5.12e-06     6.90864e-06   0.000127726    5.761e-06    3.62772e-06     15179   
+apr_Hlx_50:AprHlx50PS:PrescaleEvent                                                 1.53e-06     2.0977e-06    1.3711e-05     2.06e-06     3.85049e-07     20000   
+apr_Hlx_50:AprHlx50TCFilter:TimeClusterFilter                                       6.42e-06     8.20141e-06   5.0752e-05    8.1155e-06    1.0298e-06      20000   
+apr_Hlx_50:AprHlx50HSFilter:HelixFilter                                             4.92e-06     5.99837e-06   3.0101e-05     5.48e-06     1.86676e-06     15179   
+apr_TrkDe_50_D0200:AprTrkDe50D0200PS:PrescaleEvent                                  1.61e-06     1.95615e-06    9.13e-06      1.92e-06     3.14234e-07     20000   
+apr_TrkDe_50_D0200:AprTrkDe50D0200TCFilter:TimeClusterFilter                        7.16e-06     8.1949e-06    2.3991e-05     8.071e-06    7.33847e-07     20000   
+apr_TrkDe_50_D0200:AprTrkDe50D0200HSFilter:HelixFilter                              4.931e-06    5.87006e-06   7.9513e-05     5.541e-06    1.48055e-06     15179   
+apr_Hlx_50_Hlx_30:AprHlx50Hlx30PS:PrescaleEvent                                     1.57e-06     1.89181e-06    9.44e-06      1.84e-06     3.3142e-07      20000   
+apr_Hlx_50_Hlx_30:AprHlx50Hlx30TCFilter:TimeClusterFilter                           6.65e-06     7.70845e-06   0.000189278    7.53e-06     1.55517e-06     20000   
+apr_Hlx_50_Hlx_30:AprHlx50Hlx30HSFilter:MultiHelixFilter                            5.17e-06     5.9958e-06    8.0854e-05     5.681e-06    2.21154e-06     15179   
+apr_TwoTrkDe_50:AprTwoTrkDe50PS:PrescaleEvent                                       1.61e-06     1.9419e-06    1.6901e-05     1.91e-06     3.22024e-07     20000   
+apr_TwoTrkDe_50:AprTrkDe50MultiHelixTCFilter:TimeClusterFilter                      6.701e-06    7.6367e-06    2.6131e-05     7.54e-06     6.96761e-07     20000   
+apr_TwoTrkDe_50:AprTrkDe50MultiHelixHSFilter:HelixFilter                            4.76e-06     5.79079e-06   2.6731e-05     5.28e-06     1.95837e-06     15179   
+apr_TwoTrkDe_80m70p_D0200:AprTwoTrkDe80m70pD0200PS:PrescaleEvent                    1.61e-06      1.893e-06     9.05e-06      1.87e-06     2.56191e-07     20000   
+apr_TwoTrkDe_80m70p_D0200:AprTrkDe80m70pD0200MultiTrkTCFilter:TimeClusterFilter     6.81e-06     7.79153e-06   2.2271e-05     7.69e-06     6.91874e-07     20000   
+apr_TwoTrkDe_80m70p_D0200:AprTrkDe80m70pD0200MultiTrkHSFilter:HelixFilter           4.79e-06     5.43783e-06   1.9791e-05     5.25e-06     9.4991e-07      15179   
+apr_TrkUe_80m70p:AprTrkUe80m70pPS:PrescaleEvent                                      1.6e-06     1.85724e-06    8.571e-06     1.83e-06     2.41176e-07     20000   
+apr_TrkUe_80m70p:AprTrkUe80m70pTCFilter:TimeClusterFilter                           6.431e-06    7.31869e-06   2.3871e-05     7.22e-06     7.03527e-07     20000   
+apr_TrkUe_80m70p:AprTrkUe80m70pHSFilter:HelixFilter                                 5.01e-06     5.75891e-06   2.6661e-05     5.481e-06    1.26796e-06     15179   
+apr_TrkDe_70:AprTrkDe70PS:PrescaleEvent                                             1.57e-06     1.87177e-06    8.71e-06      1.83e-06     3.07331e-07     20000   
+apr_TrkDe_70:AprTrkDe70TCFilter:TimeClusterFilter                                   6.33e-06     7.14703e-06   3.0812e-05     7.01e-06     8.00358e-07     20000   
+apr_TrkDe_70:AprTrkDe70HSFilter:HelixFilter                                         4.88e-06     5.72832e-06   2.7272e-05     5.36e-06     1.63505e-06     15179   
+apr_TrkDe_75:AprTrkDe75PS:PrescaleEvent                                             1.56e-06     1.85411e-06   1.6501e-05     1.82e-06     2.99459e-07     20000   
+apr_TrkDe_75:AprTrkDe75TCFilter:TimeClusterFilter                                   6.33e-06     7.12287e-06   3.9621e-05       7e-06      7.71731e-07     20000   
+apr_TrkDe_75:AprTrkDe75HSFilter:HelixFilter                                         4.691e-06    5.41716e-06   2.4031e-05     5.11e-06     1.40484e-06     15179   
+apr_TrkDe_75m70p:AprTrkDe75m70pPS:PrescaleEvent                                     1.59e-06     1.84698e-06    8.39e-06      1.82e-06     2.67482e-07     20000   
+apr_TrkDe_75m70p:AprTrkDe75m70pTCFilter:TimeClusterFilter                           6.321e-06    7.17145e-06    1.859e-05     7.071e-06    6.77174e-07     20000   
+apr_TrkDe_75m70p:AprTrkDe75m70pHSFilter:HelixFilter                                 4.58e-06     5.34158e-06   2.4321e-05     5.05e-06     1.28915e-06     15179   
+apr_TrkDe_80m70p:AprTrkDe80m70pPS:PrescaleEvent                                     1.57e-06     1.8315e-06     7.421e-06      1.8e-06     2.51249e-07     20000   
+apr_TrkDe_80m70p:AprTrkDe80m70pTCFilter:TimeClusterFilter                           6.42e-06     7.2955e-06    2.2581e-05     7.191e-06    6.8142e-07      20000   
+apr_TrkDe_80m70p:AprTrkDe80m70pHSFilter:HelixFilter                                 4.69e-06     5.3522e-06    2.2181e-05      5.1e-06     1.16361e-06     15179   
+apr_TrkDe_70_D0200:AprTrkDe70D0200PS:PrescaleEvent                                  1.56e-06     1.85139e-06    8.94e-06      1.82e-06     2.54139e-07     20000   
+apr_TrkDe_70_D0200:AprTrkDe70D0200TCFilter:TimeClusterFilter                        6.38e-06     7.21832e-06   0.000197108    7.12e-06     1.49743e-06     20000   
+apr_TrkDe_70_D0200:AprTrkDe70D0200HSFilter:HelixFilter                              4.59e-06     5.16475e-06    1.781e-05     5.05e-06     6.59669e-07     15179   
+apr_TrkDe_75_D0200:AprTrkDe75D0200PS:PrescaleEvent                                  1.54e-06     1.7877e-06    2.1021e-05     1.76e-06     3.01549e-07     20000   
+apr_TrkDe_75_D0200:AprTrkDe75D0200TCFilter:TimeClusterFilter                        6.17e-06     7.01864e-06   2.8621e-05     6.93e-06     6.52923e-07     20000   
+apr_TrkDe_75_D0200:AprTrkDe75D0200HSFilter:HelixFilter                              4.65e-06     5.16068e-06   1.8431e-05     5.05e-06     6.50592e-07     15179   
+apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200PS:PrescaleEvent                           1.6e-06     1.82162e-06   4.3942e-05     1.79e-06     4.09035e-07     20000   
+apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200TCFilter:TimeClusterFilter                6.03e-06     6.92393e-06   0.000205668    6.821e-06    1.77897e-06     20000   
+apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200HSFilter:HelixFilter                      4.76e-06     5.31046e-06   3.0292e-05      5.2e-06     6.95473e-07     15179   
+apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200PS:PrescaleEvent                          1.55e-06     1.80486e-06   1.6511e-05     1.78e-06     3.02665e-07     20000   
+apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200TCFilter:TimeClusterFilter                6.22e-06     7.00158e-06   2.1701e-05     6.92e-06     6.04978e-07     20000   
+apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200HSFilter:HelixFilter                      4.67e-06     5.18278e-06   1.8741e-05     5.09e-06     6.08412e-07     15179   
+cpr_HlxUe_40:CprHlxUe40PS:PrescaleEvent                                             1.61e-06     1.87019e-06    1.048e-05     1.85e-06     2.64996e-07     20000   
+cpr_HlxUe_40:TrigCalTimePeakFinderUe:CalTimePeakFinder                              1.094e-05    1.48648e-05   0.000154356    1.281e-05    6.96589e-06     20000   
+cpr_HlxUe_40:CprHlxUe40TCFilter:TimeClusterFilter                                   6.991e-06    7.98288e-06   2.3581e-05     7.801e-06    7.41213e-07     20000   
+cpr_HlxDe_50:CprHlxDe50PS:PrescaleEvent                                             1.62e-06     1.94118e-06    9.62e-06       1.9e-06     2.93364e-07     20000   
+cpr_HlxDe_50:TrigCalTimePeakFinder:CalTimePeakFinder                                8.811e-06    1.17436e-05   0.000143576    9.72e-06     6.46373e-06     20000   
+cpr_HlxDe_50:CprHlxDe50TCFilter:TimeClusterFilter                                   6.78e-06     7.6407e-06    0.000114154    7.41e-06     1.1183e-06      20000   
+cpr_TrkDe_50_D0200:CprTrkDe50D0200PS:PrescaleEvent                                  1.66e-06     1.97885e-06    9.611e-06     1.93e-06     3.16425e-07     20000   
+cpr_TrkDe_50_D0200:CprTrkDe50D0200TCFilter:TimeClusterFilter                        6.86e-06     7.71828e-06   0.000109395    7.531e-06    1.04695e-06     20000   
+cpr_TrkDe_70:CprTrkDe70PS:PrescaleEvent                                             1.58e-06     1.84797e-06   3.3822e-05     1.81e-06     3.98135e-07     20000   
+cpr_TrkDe_70:CprTrkDe70TCFilter:TimeClusterFilter                                    6.8e-06     7.49613e-06   0.000100354    7.38e-06     1.02997e-06     20000   
+cpr_TrkDe_75:CprTrkDe75PS:PrescaleEvent                                             1.59e-06     1.85954e-06    8.911e-06     1.84e-06     2.50684e-07     20000   
+cpr_TrkDe_75:CprTrkDe75TCFilter:TimeClusterFilter                                   6.441e-06    7.07388e-06   2.5331e-05     6.981e-06    6.17393e-07     20000   
+cpr_TrkDe_75m70p:CprTrkDe75m70pPS:PrescaleEvent                                     1.53e-06     1.76545e-06   1.7491e-05     1.74e-06     2.85139e-07     20000   
+cpr_TrkDe_75m70p:CprTrkDe75m70pTCFilter:TimeClusterFilter                           6.38e-06     7.08083e-06   2.3541e-05     6.991e-06    6.22466e-07     20000   
+cpr_TrkDe_80m70p:CprTrkDe80m70pPS:PrescaleEvent                                     1.55e-06     1.77392e-06    8.85e-06      1.75e-06     2.75897e-07     20000   
+cpr_TrkDe_80m70p:CprTrkDe80m70pTCFilter:TimeClusterFilter                           6.14e-06     6.82525e-06   1.7211e-05     6.74e-06     5.95946e-07     20000   
+cpr_TrkDe_70_D0200:CprTrkDe70D0200PS:PrescaleEvent                                  1.59e-06     1.85737e-06    1.584e-05     1.83e-06     2.6161e-07      20000   
+cpr_TrkDe_70_D0200:CprTrkDe70D0200TCFilter:TimeClusterFilter                        6.38e-06     7.06547e-06    1.715e-05     6.98e-06     5.9782e-07      20000   
+cpr_TrkDe_75_D0200:CprTrkDe75D0200PS:PrescaleEvent                                  1.54e-06     1.77662e-06   1.8871e-05     1.75e-06     2.82437e-07     20000   
+cpr_TrkDe_75_D0200:CprTrkDe75D0200TCFilter:TimeClusterFilter                        6.24e-06     6.83247e-06   2.1471e-05     6.76e-06     5.63699e-07     20000   
+cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200PS:PrescaleEvent                          1.61e-06     1.83739e-06    9.161e-06     1.81e-06     2.43314e-07     20000   
+cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200TCFilter:TimeClusterFilter                6.19e-06     6.79579e-06    1.751e-05     6.71e-06     6.06216e-07     20000   
+cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200PS:PrescaleEvent                          1.61e-06     1.86878e-06    8.72e-06      1.84e-06     2.74217e-07     20000   
+cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200TCFilter:TimeClusterFilter                 6.2e-06     6.8277e-06    1.8971e-05     6.75e-06     5.64948e-07     20000   
+tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiPS:PrescaleEvent                               1.6e-06     1.85133e-06    1.661e-05     1.83e-06     2.64217e-07     20000   
+tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiTCFilter:TimeClusterFilter                    7.101e-06     8.752e-06    0.000205478    8.13e-06     9.38843e-06     20000   
+tpr_HlxDe_30p_IPAPhi:TrigHelixFinder:RobustHelixFinder                             1.0101e-05    0.000831352    0.0175782    0.000424767   0.00115007      19849   
+tpr_HlxDe_30p_IPAPhi:TrigHelixMergerDe:MergeHelices                                 9.241e-06    1.36986e-05   0.000201268    1.328e-05    2.70428e-06     19849   
+tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiHSFilter:HelixFilter                          5.47e-06     7.05201e-06   3.6421e-05     6.651e-06    1.96685e-06     19849   
+tpr_HlxDe_30p_IPA:TprHlxDe30pIPAPS:PrescaleEvent                                    1.59e-06     2.43842e-06   2.0611e-05     2.39e-06     3.65657e-07     20000   
+tpr_HlxDe_30p_IPA:TprHlxDe30pIPATCFilter:TimeClusterFilter                          6.58e-06     9.83887e-06   0.000210139    9.561e-06    4.39884e-06     20000   
+tpr_HlxDe_30p_IPA:TprHlxDe30pIPAHSFilter:HelixFilter                                4.89e-06     5.95256e-06   3.1072e-05     5.67e-06     1.34291e-06     19849   
+tpr_HlxUe_50m30p:TprHlxUe50m30pPS:PrescaleEvent                                     1.57e-06     1.95575e-06   1.7961e-05     1.92e-06     3.26534e-07     20000   
+tpr_HlxUe_50m30p:TrigTimeClusterFinderUe:TimeClusterFinder                         3.2491e-05    0.00183017     0.027883     0.00116063    0.00212727      20000   
+tpr_HlxUe_50m30p:TprHlxUe50m30pTCFilter:TimeClusterFilter                           7.64e-06     1.12569e-05   0.000203048    1.132e-05    2.11364e-06     20000   
+tpr_HlxUe_50m30p:TrigHelixFinderUe:RobustHelixFinder                                8.39e-06     0.00069794     0.0160121    0.000349389   0.000979456     19822   
+tpr_HlxUe_50m30p:TrigHelixMergerUe:MergeHelices                                     9.641e-06    1.36496e-05   0.000197888   1.3341e-05    2.36998e-06     19822   
+tpr_HlxUe_50m30p:TprHlxUe50m30pHSFilter:HelixFilter                                  5.3e-06     7.25425e-06   7.1923e-05     6.59e-06     2.71577e-06     19822   
+tpr_HlxDe_70m50p:TprHlxDe70m50pPS:PrescaleEvent                                     1.74e-06     2.68178e-06   1.1371e-05     2.691e-06    4.00335e-07     20000   
+tpr_HlxDe_70m50p:TprHlxDe70m50pTCFilter:TimeClusterFilter                           6.46e-06     9.79083e-06   0.00025922     9.571e-06    5.14331e-06     20000   
+tpr_HlxDe_70m50p:TprHlxDe70m50pHSFilter:HelixFilter                                 4.89e-06     6.27905e-06   2.5191e-05     5.781e-06    1.99785e-06     19849   
+tpr_TrkDe_50_D0200:TprTrkDe50D0200PS:PrescaleEvent                                  1.59e-06     2.08076e-06    9.57e-06      2.05e-06     3.00575e-07     20000   
+tpr_TrkDe_50_D0200:TprTrkDe50D0200TCFilter:TimeClusterFilter                        6.91e-06     8.64992e-06   0.000202618    8.34e-06     4.83719e-06     20000   
+tpr_TrkDe_50_D0200:TprTrkDe50D0200HSFilter:HelixFilter                              4.861e-06    5.89472e-06   2.4091e-05     5.45e-06     1.69257e-06     19930   
+tpr_TrkDe_80m70p:TprTrkDe80m70pPS:PrescaleEvent                                     1.56e-06     1.96603e-06   1.7571e-05     1.89e-06     3.74961e-07     20000   
+tpr_TrkDe_80m70p:TprTrkDe80m70pTCFilter:TimeClusterFilter                           6.63e-06     8.08131e-06   0.000209479    7.63e-06     5.03465e-06     20000   
+tpr_TrkDe_80m70p:TprTrkDe80m70pHSFilter:HelixFilter                                 4.61e-06      5.536e-06    2.5951e-05     5.111e-06    1.72915e-06     19849   
+tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200PS:PrescaleEvent                          1.63e-06     1.92467e-06    7.381e-06     1.88e-06     2.68983e-07     20000   
+tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200TCFilter:TimeClusterFilter                6.49e-06     7.80315e-06   0.000205838    7.411e-06    5.34888e-06     20000   
+tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200HSFilter:HelixFilter                      4.76e-06     5.43261e-06   2.3301e-05     5.23e-06     9.73793e-07     19849   
+[art]:TriggerResults:TriggerResultInserter                                          3.61e-06     3.99505e-06   1.9191e-05     3.95e-06     4.15736e-07     20000   
+apr_proton_p150:AprProtonP150TriggerInfoMerger:MergeTriggerInfo                    1.9151e-05    2.17918e-05   8.9044e-05    2.1551e-05    1.93648e-06     11394   
+mpr_TrkDe_80m70p_D0200:TrigMprKSFDe:LoopHelixFit                                   0.000149766   0.00638616     0.0374717     0.0051665    0.00468311      9724    
+mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200KSFilter:KalSeedFilter                    7.91e-06     1.84905e-05   0.000127435    1.708e-05    6.81325e-06     9724    
+apr_TC_calo:AprTCCaloTriggerInfoMerger:MergeTriggerInfo                             1.928e-05    2.05437e-05   3.8002e-05    2.0351e-05    1.1315e-06      2078    
+calo_cluster_60:CaloCluster60TriggerInfoMerger:MergeTriggerInfo                     9.871e-06    1.47798e-05   2.9441e-05     1.544e-05    3.37694e-06     1376    
+calo_cluster_50:CaloCluster50TriggerInfoMerger:MergeTriggerInfo                    1.0101e-05    1.58771e-05   2.9192e-05    1.5981e-05    3.48172e-06     3536    
+cpr_HlxUe_40:TrigCalHelixFinderUe:CalHelixFinder                                   2.3401e-05    0.000116209   0.00119784    7.9974e-05    0.000105486     1603    
+cpr_HlxUe_40:TrigCalHelixMergerUe:MergeHelices                                      1.039e-05    1.19807e-05   1.9901e-05    1.1831e-05    1.08658e-06     1603    
+cpr_HlxUe_40:CprHlxUe40HSFilter:HelixFilter                                         5.51e-06     6.45909e-06   2.9491e-05     6.11e-06     1.89676e-06     1603    
+cpr_HlxDe_50:TrigCalHelixFinderDe:CalHelixFinder                                   2.0381e-05    0.000117078   0.00123484    7.9854e-05    0.000115141     1694    
+cpr_HlxDe_50:TrigCalHelixMergerDe:MergeHelices                                      9.84e-06     1.17705e-05   2.2151e-05     1.147e-05    1.28225e-06     1694    
+cpr_HlxDe_50:CprHlxDe50HSFilter:HelixFilter                                         5.44e-06     6.52234e-06   2.6251e-05     6.02e-06     1.98824e-06     1694    
+cpr_TrkDe_50_D0200:CprTrkDe50D0200HSFilter:HelixFilter                              5.13e-06     6.01186e-06    1.91e-05       5.7e-06     1.3079e-06      1694    
+cpr_TrkDe_70:CprTrkDe70HSFilter:HelixFilter                                         4.84e-06     5.68768e-06   2.2801e-05     5.29e-06     1.6355e-06      1694    
+cpr_TrkDe_75:CprTrkDe75HSFilter:HelixFilter                                         4.74e-06     5.44429e-06   1.8011e-05     5.171e-06    1.1194e-06      1694    
+cpr_TrkDe_75m70p:CprTrkDe75m70pHSFilter:HelixFilter                                 4.83e-06     5.50977e-06   1.5641e-05     5.26e-06     9.75794e-07     1694    
+cpr_TrkDe_80m70p:CprTrkDe80m70pHSFilter:HelixFilter                                 4.81e-06     5.41857e-06   1.5371e-05     5.171e-06    1.00332e-06     1694    
+cpr_TrkDe_70_D0200:CprTrkDe70D0200HSFilter:HelixFilter                               4.9e-06     5.48387e-06    1.482e-05     5.29e-06     8.82658e-07     1694    
+cpr_TrkDe_75_D0200:CprTrkDe75D0200HSFilter:HelixFilter                              4.82e-06     5.46176e-06    1.197e-05     5.311e-06    7.21275e-07     1694    
+cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200HSFilter:HelixFilter                      4.691e-06    5.27706e-06   1.1851e-05     5.11e-06     7.65885e-07     1694    
+cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200HSFilter:HelixFilter                      4.651e-06    5.35152e-06   1.7131e-05     5.16e-06     8.59504e-07     1694    
+tpr_HlxDe_70m50p:TprHlxDe70m50pTriggerInfoMerger:MergeTriggerInfo                  1.4741e-05    1.87529e-05   2.7021e-05    1.96805e-05   2.16943e-06      846    
+tpr_TrkDe_50_D0200:TrigKSFDe:LoopHelixFit                                          0.000163357   0.00132274    0.00497872    0.00121312    0.000703263     1067    
+tpr_TrkDe_50_D0200:TprTrkDe50D0200KSFilter:KalSeedFilter                            8.021e-06    1.26008e-05   7.1533e-05    1.3451e-05    3.31455e-06     1067    
+apr_proton_p250:AprProtonP250TriggerInfoMerger:MergeTriggerInfo                     1.503e-05    1.70726e-05   2.6321e-05    1.6921e-05    1.20332e-06     1252    
+apr_proton_p335:AprProtonP335TriggerInfoMerger:MergeTriggerInfo                     1.335e-05    1.50911e-05   2.2301e-05     1.485e-05    1.11981e-06      301    
+apr_Hlx_30:AprHlx30TriggerInfoMerger:MergeTriggerInfo                              1.6381e-05    1.97855e-05   6.0773e-05    1.9321e-05    1.89762e-06     1358    
+apr_Hlx_50:AprHlx50TriggerInfoMerger:MergeTriggerInfo                              1.4071e-05    1.62324e-05   2.3371e-05     1.612e-05    1.15137e-06      798    
+apr_TrkDe_50_D0200:TrigAprKSF:LoopHelixFit                                         0.000145396   0.00104495    0.00456146    0.000887081   0.000790343      618    
+apr_TrkDe_50_D0200:AprTrkDe50D0200KSFilter:KalSeedFilter                            7.67e-06     1.08129e-05   2.3491e-05     9.42e-06     2.75077e-06      618    
+apr_TrkDe_50_D0200:AprTrkDe50D0200TriggerInfoMerger:MergeTriggerInfo               1.9771e-05    2.14355e-05   2.7331e-05    2.1241e-05    9.65664e-07      101    
+apr_TrkDe_70:AprTrkDe70KSFilter:KalSeedFilter                                       4.68e-06      7.265e-06     1.482e-05     5.846e-06    2.34347e-06      466    
+tpr_TrkDe_50_D0200:TprTrkDe50D0200TriggerInfoMerger:MergeTriggerInfo               2.0601e-05    2.16765e-05   2.7391e-05    2.15255e-05   7.69341e-07      156    
+tpr_HlxUe_50m30p:TprHlxUe50m30pTriggerInfoMerger:MergeTriggerInfo                  1.8661e-05    2.07974e-05   2.9591e-05    2.0661e-05    1.02657e-06     1080    
+apr_TrkUe_80m70p:TrigAprUeKSF:LoopHelixFit                                         0.000149226   0.000819497   0.00553359    0.000612386   0.000707527      382    
+apr_TrkUe_80m70p:AprTrkUe80m70pKSFilter:KalSeedFilter                               7.25e-06     9.4665e-06    2.1711e-05     8.87e-06     1.94316e-06      382    
+apr_TrkDe_75:AprTrkDe75KSFilter:KalSeedFilter                                       4.19e-06     5.45124e-06    1.168e-05     4.88e-06     1.41823e-06      410    
+apr_TrkDe_75m70p:AprTrkDe75m70pKSFilter:KalSeedFilter                                4.4e-06     5.51509e-06   1.1321e-05    4.9905e-06    1.31719e-06      440    
+apr_TrkDe_80m70p:AprTrkDe80m70pKSFilter:KalSeedFilter                                4.3e-06     5.40979e-06   1.5421e-05     4.845e-06    1.45733e-06      358    
+tpr_TrkDe_80m70p:TprTrkDe80m70pKSFilter:KalSeedFilter                               4.97e-06     7.61197e-06    1.861e-05     8.301e-06    2.36669e-06      557    
+tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200KSFilter:KalSeedFilter                    4.56e-06     6.80911e-06   1.6311e-05     6.14e-06     1.82443e-06      349    
+mpr_TrkDe_80m70p_D0200:MprTrkDe80m70pD0200TriggerInfoMerger:MergeTriggerInfo       2.1881e-05    2.37959e-05   6.3122e-05    2.3051e-05    3.80908e-06      131    
+calo_cluster_80:CaloCluster80TriggerInfoMerger:MergeTriggerInfo                    1.4451e-05    1.66073e-05   2.6181e-05     1.552e-05    2.32028e-06      285    
+calo_cluster_75:CaloCluster75TriggerInfoMerger:MergeTriggerInfo                    1.1711e-05    1.4856e-05    2.6371e-05    1.3851e-05    2.61235e-06      440    
+calo_cluster_70:CaloCluster70TriggerInfoMerger:MergeTriggerInfo                    1.0311e-05    1.39248e-05   2.2891e-05     1.312e-05    2.80098e-06      653    
+tpr_TrkDe_50_D0200:TrigHelixFinder:RobustHelixFinder                                9.16e-06     4.37099e-05   0.000216518   2.6811e-05    5.41129e-05      81     
+tpr_TrkDe_50_D0200:TrigHelixMergerDe:MergeHelices                                   9.59e-06     1.23674e-05    1.365e-05     1.262e-05    9.14577e-07      81     
+calo_photon:CaloPhotonTriggerInfoMerger:MergeTriggerInfo                            1.182e-05    1.55293e-05   2.4151e-05    1.5476e-05    1.79007e-06      356    
+tpr_HlxDe_30p_IPA:TprHlxDe30pIPATriggerInfoMerger:MergeTriggerInfo                 1.5141e-05    1.99982e-05   3.2501e-05    2.0541e-05    1.91301e-06      367    
+apr_TrkDe_70:TrigAprKSF:LoopHelixFit                                               0.000147306   0.000882752   0.00612153    0.000634435   0.000769876      158    
+cpr_HlxDe_50:CprHlxDe50TriggerInfoMerger:MergeTriggerInfo                          1.9291e-05    2.06069e-05   2.5601e-05    2.05305e-05   8.61638e-07      72     
+cpr_TrkDe_50_D0200:TrigCalSeedFitDe:LoopHelixFit                                   0.000188907   0.00104517    0.00347297    0.00109299    0.000735414      69     
+cpr_TrkDe_50_D0200:CprTrkDe50D0200KSFilter:KalSeedFilter                            8.58e-06     1.18813e-05   1.9161e-05     1.078e-05    2.56766e-06      69     
+cpr_TrkDe_70:CprTrkDe70KSFilter:KalSeedFilter                                       5.27e-06     7.28119e-06    1.432e-05     5.93e-06     2.1695e-06       53     
+cpr_TrkDe_75:CprTrkDe75KSFilter:KalSeedFilter                                       4.85e-06     6.33823e-06    9.371e-06    5.4655e-06    1.49983e-06      48     
+cpr_TrkDe_75m70p:CprTrkDe75m70pKSFilter:KalSeedFilter                               5.01e-06     6.56523e-06    9.17e-06      5.745e-06    1.35745e-06      48     
+cpr_TrkDe_80m70p:CprTrkDe80m70pKSFilter:KalSeedFilter                               4.69e-06     6.24864e-06   1.3751e-05     5.355e-06    1.72771e-06      50     
+cpr_TrkDe_70_D0200:CprTrkDe70D0200KSFilter:KalSeedFilter                            4.93e-06     6.53463e-06    8.981e-06     5.925e-06    1.23858e-06      30     
+cpr_TrkDe_75_D0200:CprTrkDe75D0200KSFilter:KalSeedFilter                            5.13e-06      6.795e-06    1.2781e-05     5.86e-06     1.7998e-06       29     
+cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200KSFilter:KalSeedFilter                    5.07e-06     6.7343e-06     1.525e-05    5.8205e-06    2.01751e-06      30     
+cpr_TrkDe_80m70p_D0200:CprTrkDe80m70pD0200KSFilter:KalSeedFilter                    5.14e-06      6.742e-06       9e-06       5.755e-06    1.51442e-06      30     
+tpr_TrkDe_80m70p:TrigKSFDe:LoopHelixFit                                            0.000178197   0.000925024   0.00300166    0.00073115    0.000602661      47     
+tpr_TrkDe_80m70p:TprTrkDe80m70pTriggerInfoMerger:MergeTriggerInfo                  1.8081e-05    2.1165e-05    2.2601e-05    2.1411e-05    1.62818e-06       5     
+tpr_HlxDe_30p_IPAPhi:TprHlxDe30pIPAPhiTriggerInfoMerger:MergeTriggerInfo           1.9641e-05    2.09294e-05   2.6511e-05    2.09205e-05   8.1471e-07       82     
+apr_TrkDe_70_D0200:AprTrkDe70D0200KSFilter:KalSeedFilter                             4.4e-06     5.76659e-06    1.114e-05     5.15e-06     1.46168e-06      133    
+apr_TrkDe_75_D0200:AprTrkDe75D0200KSFilter:KalSeedFilter                            4.38e-06     5.75775e-06    1.302e-05     4.92e-06     1.8123e-06       113    
+apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200KSFilter:KalSeedFilter                    4.31e-06     5.4709e-06     1.088e-05     4.865e-06    1.38201e-06      128    
+apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200KSFilter:KalSeedFilter                    4.52e-06     5.63577e-06   1.1131e-05     5.08e-06     1.39786e-06      93     
+calo_RMC:CaloRMCTriggerInfoMerger:MergeTriggerInfo                                 1.2561e-05    1.35134e-05   1.5751e-05    1.3391e-05    6.44602e-07      41     
+calo_NNCE:CaloNNCETriggerInfoMerger:MergeTriggerInfo                               1.3841e-05    1.47872e-05    2.017e-05    1.4456e-05    1.12229e-06      32     
+apr_Hlx_50_Hlx_30:AprHlx50Hlx30TriggerInfoMerger:MergeTriggerInfo                   1.811e-05    2.00068e-05    2.249e-05    2.0026e-05    1.1046e-06       20     
+apr_TwoTrkDe_50:AprTrkDe50MultiHelixKSFilter:KalSeedFilter                          5.69e-06     8.05091e-06    1.45e-05      6.331e-06    2.71177e-06      33     
+cpr_TrkDe_50_D0200:CprTrkDe50D0200TriggerInfoMerger:MergeTriggerInfo               2.0891e-05    2.26051e-05   2.9222e-05    2.1821e-05    2.31189e-06      17     
+apr_TwoTrkDe_50:TrigAprKSF:LoopHelixFit                                            0.00098687    0.00121062    0.00143436    0.00121062    0.000223748       2     
+apr_TwoTrkDe_80m70p_D0200:AprTrkDe80m70pD0200MultiTrkKSFilter:KalSeedFilter         5.411e-06    6.01056e-06    7.201e-06     5.74e-06     5.61457e-07       9     
+apr_TrkDe_70:AprTrkDe70TriggerInfoMerger:MergeTriggerInfo                          1.7911e-05    2.03209e-05    2.249e-05    2.0446e-05    1.44766e-06      14     
+apr_TrkDe_75:AprTrkDe75TriggerInfoMerger:MergeTriggerInfo                          1.7761e-05    1.87034e-05   1.9911e-05    1.8606e-05    8.31184e-07       8     
+apr_TrkDe_75m70p:AprTrkDe75m70pTriggerInfoMerger:MergeTriggerInfo                  1.5951e-05    1.71458e-05   1.8381e-05     1.709e-05    6.68489e-07       8     
+apr_TrkDe_80m70p:AprTrkDe80m70pTriggerInfoMerger:MergeTriggerInfo                   1.537e-05    1.59388e-05    1.637e-05    1.60105e-05   3.56968e-07       6     
+tpr_TrkDe_80m70p_D0200:TprTrkDe80m70pD0200TriggerInfoMerger:MergeTriggerInfo       1.7601e-05    1.7601e-05    1.7601e-05    1.7601e-05         0            1     
+cpr_TrkDe_70:CprTrkDe70TriggerInfoMerger:MergeTriggerInfo                          1.6921e-05    1.82293e-05   1.9571e-05    1.8496e-05    8.75317e-07       6     
+cpr_TrkDe_75:CprTrkDe75TriggerInfoMerger:MergeTriggerInfo                          1.6841e-05    1.71977e-05   1.7391e-05    1.7361e-05    2.52499e-07       3     
+cpr_TrkDe_75m70p:CprTrkDe75m70pTriggerInfoMerger:MergeTriggerInfo                  1.5441e-05    1.57977e-05   1.6001e-05    1.5951e-05    2.53026e-07       3     
+cpr_TrkDe_70_D0200:CprTrkDe70D0200TriggerInfoMerger:MergeTriggerInfo               1.5371e-05    1.67975e-05   1.7981e-05    1.67905e-05   9.59511e-07       6     
+cpr_TrkDe_75_D0200:CprTrkDe75D0200TriggerInfoMerger:MergeTriggerInfo               1.4191e-05    1.4781e-05    1.5391e-05    1.4761e-05    4.90102e-07       3     
+cpr_TrkDe_75m70p_D0200:CprTrkDe75m70pD0200TriggerInfoMerger:MergeTriggerInfo        1.463e-05    1.50133e-05    1.574e-05     1.467e-05    5.1409e-07        3     
+apr_TrkDe_70_D0200:AprTrkDe70D0200TriggerInfoMerger:MergeTriggerInfo                1.56e-05     1.6458e-05    1.7941e-05    1.61455e-05   9.19525e-07       4     
+apr_TrkDe_75_D0200:AprTrkDe75D0200TriggerInfoMerger:MergeTriggerInfo                1.442e-05    1.47437e-05    1.504e-05    1.4771e-05    2.53851e-07       3     
+apr_TrkDe_75m70p_D0200:AprTrkDe75m70pD0200TriggerInfoMerger:MergeTriggerInfo       1.4391e-05    1.51673e-05    1.61e-05     1.5011e-05    7.06399e-07       3     
+apr_TrkDe_80m70p_D0200:AprTrkDe80m70pD0200TriggerInfoMerger:MergeTriggerInfo        1.57e-05     1.5785e-05     1.587e-05    1.5785e-05      8.5e-08         2     
+cpr_TrkDe_70:TrigCalSeedFitDe:LoopHelixFit                                         0.000256151   0.000944015   0.00149451    0.00108138    0.000514804       3     
+apr_TrkUe_80m70p:AprTrkUe80m70pTriggerInfoMerger:MergeTriggerInfo                  2.1441e-05    2.19796e-05   2.2731e-05    2.1801e-05    4.19095e-07       7     
+apr_TwoTrkDe_50:AprTrkDe50MultiHelixTriggerInfoMerger:MergeTriggerInfo             2.2151e-05    2.4011e-05    2.5871e-05    2.4011e-05     1.86e-06         2     
 =====================================================================================================================================================================
 DbEngine::endJob
-    Total time in reading DB: 0.472412 s
+    Total time in reading DB: 0.363802 s
     Total time waiting for locks: 0 s
-    Total time in locks: 0.368476 s
+    Total time in locks: 0.306113 s
     valcache memory: 588631 b
   Database cache stats:
     cache nTable : 11
@@ -725,6 +726,7 @@ TrigReport        Run    Success      Error
 
 TrigReport ---------- Modules in path: apr_Hlx_30 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        266      20000      20000          0          0 Prefetch
 TrigReport        266      20000      20000          0          0 AprHlx30PS
 TrigReport        266      20000      20000          0          0 CaloHitMakerFast
 TrigReport        266      20000      20000          0          0 CaloClusterFast
@@ -741,6 +743,7 @@ TrigReport        266       1358       1358          0          0 AprHlx30Trigge
 
 TrigReport ---------- Modules in path: apr_Hlx_50 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        265      20000      20000          0          0 Prefetch
 TrigReport        265      20000      20000          0          0 AprHlx50PS
 TrigReport        265      20000      20000          0          0 CaloHitMakerFast
 TrigReport        265      20000      20000          0          0 CaloClusterFast
@@ -757,6 +760,7 @@ TrigReport        265        798        798          0          0 AprHlx50Trigge
 
 TrigReport ---------- Modules in path: apr_Hlx_50_Hlx_30 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        255      20000      20000          0          0 Prefetch
 TrigReport        255      20000      20000          0          0 AprHlx50Hlx30PS
 TrigReport        255      20000      20000          0          0 CaloHitMakerFast
 TrigReport        255      20000      20000          0          0 CaloClusterFast
@@ -773,6 +777,7 @@ TrigReport        255         20         20          0          0 AprHlx50Hlx30T
 
 TrigReport ---------- Modules in path: apr_TC ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        510      20000      20000          0          0 Prefetch
 TrigReport        510      20000          0      20000          0 AprTCPS
 TrigReport        510          0          0          0          0 CaloHitMakerFast
 TrigReport        510          0          0          0          0 CaloClusterFast
@@ -786,6 +791,7 @@ TrigReport        510          0          0          0          0 AprTCTriggerIn
 
 TrigReport ---------- Modules in path: apr_TC_calo ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        511      20000      20000          0          0 Prefetch
 TrigReport        511      20000      20000          0          0 AprTCCaloPS
 TrigReport        511      20000      20000          0          0 CaloHitMakerFast
 TrigReport        511      20000      20000          0          0 CaloClusterFast
@@ -799,6 +805,7 @@ TrigReport        511       2078       2078          0          0 AprTCCaloTrigg
 
 TrigReport ---------- Modules in path: apr_TrkDe_50_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        260      20000      20000          0          0 Prefetch
 TrigReport        260      20000      20000          0          0 AprTrkDe50D0200PS
 TrigReport        260      20000      20000          0          0 CaloHitMakerFast
 TrigReport        260      20000      20000          0          0 CaloClusterFast
@@ -817,6 +824,7 @@ TrigReport        260        101        101          0          0 AprTrkDe50D020
 
 TrigReport ---------- Modules in path: apr_TrkDe_70 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        213      20000      20000          0          0 Prefetch
 TrigReport        213      20000      20000          0          0 AprTrkDe70PS
 TrigReport        213      20000      20000          0          0 CaloHitMakerFast
 TrigReport        213      20000      20000          0          0 CaloClusterFast
@@ -835,6 +843,7 @@ TrigReport        213         14         14          0          0 AprTrkDe70Trig
 
 TrigReport ---------- Modules in path: apr_TrkDe_70_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        203      20000      20000          0          0 Prefetch
 TrigReport        203      20000      20000          0          0 AprTrkDe70D0200PS
 TrigReport        203      20000      20000          0          0 CaloHitMakerFast
 TrigReport        203      20000      20000          0          0 CaloClusterFast
@@ -853,6 +862,7 @@ TrigReport        203          4          4          0          0 AprTrkDe70D020
 
 TrigReport ---------- Modules in path: apr_TrkDe_75 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        212      20000      20000          0          0 Prefetch
 TrigReport        212      20000      20000          0          0 AprTrkDe75PS
 TrigReport        212      20000      20000          0          0 CaloHitMakerFast
 TrigReport        212      20000      20000          0          0 CaloClusterFast
@@ -871,6 +881,7 @@ TrigReport        212          8          8          0          0 AprTrkDe75Trig
 
 TrigReport ---------- Modules in path: apr_TrkDe_75_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        202      20000      20000          0          0 Prefetch
 TrigReport        202      20000      20000          0          0 AprTrkDe75D0200PS
 TrigReport        202      20000      20000          0          0 CaloHitMakerFast
 TrigReport        202      20000      20000          0          0 CaloClusterFast
@@ -889,6 +900,7 @@ TrigReport        202          3          3          0          0 AprTrkDe75D020
 
 TrigReport ---------- Modules in path: apr_TrkDe_75m70p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        211      20000      20000          0          0 Prefetch
 TrigReport        211      20000      20000          0          0 AprTrkDe75m70pPS
 TrigReport        211      20000      20000          0          0 CaloHitMakerFast
 TrigReport        211      20000      20000          0          0 CaloClusterFast
@@ -907,6 +919,7 @@ TrigReport        211          8          8          0          0 AprTrkDe75m70p
 
 TrigReport ---------- Modules in path: apr_TrkDe_75m70p_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        201      20000      20000          0          0 Prefetch
 TrigReport        201      20000      20000          0          0 AprTrkDe75m70pD0200PS
 TrigReport        201      20000      20000          0          0 CaloHitMakerFast
 TrigReport        201      20000      20000          0          0 CaloClusterFast
@@ -925,6 +938,7 @@ TrigReport        201          3          3          0          0 AprTrkDe75m70p
 
 TrigReport ---------- Modules in path: apr_TrkDe_80m70p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        210      20000      20000          0          0 Prefetch
 TrigReport        210      20000      20000          0          0 AprTrkDe80m70pPS
 TrigReport        210      20000      20000          0          0 CaloHitMakerFast
 TrigReport        210      20000      20000          0          0 CaloClusterFast
@@ -943,6 +957,7 @@ TrigReport        210          6          6          0          0 AprTrkDe80m70p
 
 TrigReport ---------- Modules in path: apr_TrkDe_80m70p_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        200      20000      20000          0          0 Prefetch
 TrigReport        200      20000      20000          0          0 AprTrkDe80m70pD0200PS
 TrigReport        200      20000      20000          0          0 CaloHitMakerFast
 TrigReport        200      20000      20000          0          0 CaloClusterFast
@@ -961,6 +976,7 @@ TrigReport        200          2          2          0          0 AprTrkDe80m70p
 
 TrigReport ---------- Modules in path: apr_TrkUe_80m70p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        230      20000      20000          0          0 Prefetch
 TrigReport        230      20000      20000          0          0 AprTrkUe80m70pPS
 TrigReport        230      20000      20000          0          0 CaloHitMakerFast
 TrigReport        230      20000      20000          0          0 CaloClusterFast
@@ -979,6 +995,7 @@ TrigReport        230          7          7          0          0 AprTrkUe80m70p
 
 TrigReport ---------- Modules in path: apr_TwoTrkDe_50 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        250      20000      20000          0          0 Prefetch
 TrigReport        250      20000      20000          0          0 AprTwoTrkDe50PS
 TrigReport        250      20000      20000          0          0 CaloHitMakerFast
 TrigReport        250      20000      20000          0          0 CaloClusterFast
@@ -997,6 +1014,7 @@ TrigReport        250          2          2          0          0 AprTrkDe50Mult
 
 TrigReport ---------- Modules in path: apr_TwoTrkDe_80m70p_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        240      20000      20000          0          0 Prefetch
 TrigReport        240      20000      20000          0          0 AprTwoTrkDe80m70pD0200PS
 TrigReport        240      20000      20000          0          0 CaloHitMakerFast
 TrigReport        240      20000      20000          0          0 CaloClusterFast
@@ -1015,6 +1033,7 @@ TrigReport        240          0          0          0          0 AprTrkDe80m70p
 
 TrigReport ---------- Modules in path: apr_proton_p150 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        272      20000      20000          0          0 Prefetch
 TrigReport        272      20000      20000          0          0 AprProtonP150PS
 TrigReport        272      20000      20000          0          0 CaloHitMakerFast
 TrigReport        272      20000      20000          0          0 CaloClusterFast
@@ -1031,6 +1050,7 @@ TrigReport        272      11394      11394          0          0 AprProtonP150T
 
 TrigReport ---------- Modules in path: apr_proton_p250 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        271      20000      20000          0          0 Prefetch
 TrigReport        271      20000      20000          0          0 AprProtonP250PS
 TrigReport        271      20000      20000          0          0 CaloHitMakerFast
 TrigReport        271      20000      20000          0          0 CaloClusterFast
@@ -1047,6 +1067,7 @@ TrigReport        271       1252       1252          0          0 AprProtonP250T
 
 TrigReport ---------- Modules in path: apr_proton_p335 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        270      20000      20000          0          0 Prefetch
 TrigReport        270      20000      20000          0          0 AprProtonP335PS
 TrigReport        270      20000      20000          0          0 CaloHitMakerFast
 TrigReport        270      20000      20000          0          0 CaloClusterFast
@@ -1063,12 +1084,14 @@ TrigReport        270        301        301          0          0 AprProtonP335T
 
 TrigReport ---------- Modules in path: calo_N0Source ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        700      20000      20000          0          0 Prefetch
 TrigReport        700      20000          0      20000          0 CaloN0SourcePS
 TrigReport        700          0          0          0          0 CaloHitMakerFast
 TrigReport        700          0          0          0          0 CaloN0SourceFilter
 
 TrigReport ---------- Modules in path: calo_NNCE ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        401      20000      20000          0          0 Prefetch
 TrigReport        401      20000      20000          0          0 CaloNNCEPS
 TrigReport        401      20000      20000          0          0 CaloHitMakerFast
 TrigReport        401      20000      20000          0          0 CaloClusterFast
@@ -1078,6 +1101,7 @@ TrigReport        401         32         32          0          0 CaloNNCETrigge
 
 TrigReport ---------- Modules in path: calo_RMC ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        420      20000      20000          0          0 Prefetch
 TrigReport        420      20000      20000          0          0 CaloRMCPS
 TrigReport        420      20000      20000          0          0 CaloHitMakerFast
 TrigReport        420      20000      20000          0          0 CaloClusterFast
@@ -1086,6 +1110,7 @@ TrigReport        420         41         41          0          0 CaloRMCTrigger
 
 TrigReport ---------- Modules in path: calo_cluster_50 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        425      20000      20000          0          0 Prefetch
 TrigReport        425      20000      20000          0          0 CaloCluster50PS
 TrigReport        425      20000      20000          0          0 CaloHitMakerFast
 TrigReport        425      20000      20000          0          0 CaloClusterFast
@@ -1094,6 +1119,7 @@ TrigReport        425       3536       3536          0          0 CaloCluster50T
 
 TrigReport ---------- Modules in path: calo_cluster_60 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        426      20000      20000          0          0 Prefetch
 TrigReport        426      20000      20000          0          0 CaloCluster60PS
 TrigReport        426      20000      20000          0          0 CaloHitMakerFast
 TrigReport        426      20000      20000          0          0 CaloClusterFast
@@ -1102,6 +1128,7 @@ TrigReport        426       1376       1376          0          0 CaloCluster60T
 
 TrigReport ---------- Modules in path: calo_cluster_70 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        427      20000      20000          0          0 Prefetch
 TrigReport        427      20000      20000          0          0 CaloCluster70PS
 TrigReport        427      20000      20000          0          0 CaloHitMakerFast
 TrigReport        427      20000      20000          0          0 CaloClusterFast
@@ -1110,6 +1137,7 @@ TrigReport        427        653        653          0          0 CaloCluster70T
 
 TrigReport ---------- Modules in path: calo_cluster_75 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        428      20000      20000          0          0 Prefetch
 TrigReport        428      20000      20000          0          0 CaloCluster75PS
 TrigReport        428      20000      20000          0          0 CaloHitMakerFast
 TrigReport        428      20000      20000          0          0 CaloClusterFast
@@ -1118,6 +1146,7 @@ TrigReport        428        440        440          0          0 CaloCluster75T
 
 TrigReport ---------- Modules in path: calo_cluster_80 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        429      20000      20000          0          0 Prefetch
 TrigReport        429      20000      20000          0          0 CaloCluster80PS
 TrigReport        429      20000      20000          0          0 CaloHitMakerFast
 TrigReport        429      20000      20000          0          0 CaloClusterFast
@@ -1126,6 +1155,7 @@ TrigReport        429        285        285          0          0 CaloCluster80T
 
 TrigReport ---------- Modules in path: calo_cosmic ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        402      20000      20000          0          0 Prefetch
 TrigReport        402      20000      20000          0          0 CaloCosmicPS
 TrigReport        402      20000      20000          0          0 CaloHitMakerFast
 TrigReport        402      20000      20000          0          0 CaloClusterFast
@@ -1134,6 +1164,7 @@ TrigReport        402          0          0          0          0 CaloCosmicTrig
 
 TrigReport ---------- Modules in path: calo_photon ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        400      20000      20000          0          0 Prefetch
 TrigReport        400      20000      20000          0          0 CaloPhotonPS
 TrigReport        400      20000      20000          0          0 CaloHitMakerFast
 TrigReport        400      20000      20000          0          0 CaloClusterFast
@@ -1142,6 +1173,7 @@ TrigReport        400        356        356          0          0 CaloPhotonTrig
 
 TrigReport ---------- Modules in path: cpr_HlxDe_50 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        180      20000      20000          0          0 Prefetch
 TrigReport        180      20000      20000          0          0 CprHlxDe50PS
 TrigReport        180      20000      20000          0          0 CaloHitMakerFast
 TrigReport        180      20000      20000          0          0 CaloClusterFast
@@ -1158,6 +1190,7 @@ TrigReport        180         72         72          0          0 CprHlxDe50Trig
 
 TrigReport ---------- Modules in path: cpr_HlxUe_40 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        181      20000      20000          0          0 Prefetch
 TrigReport        181      20000      20000          0          0 CprHlxUe40PS
 TrigReport        181      20000      20000          0          0 CaloHitMakerFast
 TrigReport        181      20000      20000          0          0 CaloClusterFast
@@ -1173,6 +1206,7 @@ TrigReport        181       1603         28       1575          0 CprHlxUe40HSFi
 
 TrigReport ---------- Modules in path: cpr_TrkDe_50_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        175      20000      20000          0          0 Prefetch
 TrigReport        175      20000      20000          0          0 CprTrkDe50D0200PS
 TrigReport        175      20000      20000          0          0 CaloHitMakerFast
 TrigReport        175      20000      20000          0          0 CaloClusterFast
@@ -1191,6 +1225,7 @@ TrigReport        175         17         17          0          0 CprTrkDe50D020
 
 TrigReport ---------- Modules in path: cpr_TrkDe_70 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        163      20000      20000          0          0 Prefetch
 TrigReport        163      20000      20000          0          0 CprTrkDe70PS
 TrigReport        163      20000      20000          0          0 CaloHitMakerFast
 TrigReport        163      20000      20000          0          0 CaloClusterFast
@@ -1209,6 +1244,7 @@ TrigReport        163          6          6          0          0 CprTrkDe70Trig
 
 TrigReport ---------- Modules in path: cpr_TrkDe_70_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        153      20000      20000          0          0 Prefetch
 TrigReport        153      20000      20000          0          0 CprTrkDe70D0200PS
 TrigReport        153      20000      20000          0          0 CaloHitMakerFast
 TrigReport        153      20000      20000          0          0 CaloClusterFast
@@ -1227,6 +1263,7 @@ TrigReport        153          6          6          0          0 CprTrkDe70D020
 
 TrigReport ---------- Modules in path: cpr_TrkDe_75 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        162      20000      20000          0          0 Prefetch
 TrigReport        162      20000      20000          0          0 CprTrkDe75PS
 TrigReport        162      20000      20000          0          0 CaloHitMakerFast
 TrigReport        162      20000      20000          0          0 CaloClusterFast
@@ -1245,6 +1282,7 @@ TrigReport        162          3          3          0          0 CprTrkDe75Trig
 
 TrigReport ---------- Modules in path: cpr_TrkDe_75_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        152      20000      20000          0          0 Prefetch
 TrigReport        152      20000      20000          0          0 CprTrkDe75D0200PS
 TrigReport        152      20000      20000          0          0 CaloHitMakerFast
 TrigReport        152      20000      20000          0          0 CaloClusterFast
@@ -1263,6 +1301,7 @@ TrigReport        152          3          3          0          0 CprTrkDe75D020
 
 TrigReport ---------- Modules in path: cpr_TrkDe_75m70p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        161      20000      20000          0          0 Prefetch
 TrigReport        161      20000      20000          0          0 CprTrkDe75m70pPS
 TrigReport        161      20000      20000          0          0 CaloHitMakerFast
 TrigReport        161      20000      20000          0          0 CaloClusterFast
@@ -1281,6 +1320,7 @@ TrigReport        161          3          3          0          0 CprTrkDe75m70p
 
 TrigReport ---------- Modules in path: cpr_TrkDe_75m70p_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        151      20000      20000          0          0 Prefetch
 TrigReport        151      20000      20000          0          0 CprTrkDe75m70pD0200PS
 TrigReport        151      20000      20000          0          0 CaloHitMakerFast
 TrigReport        151      20000      20000          0          0 CaloClusterFast
@@ -1299,6 +1339,7 @@ TrigReport        151          3          3          0          0 CprTrkDe75m70p
 
 TrigReport ---------- Modules in path: cpr_TrkDe_80m70p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        160      20000      20000          0          0 Prefetch
 TrigReport        160      20000      20000          0          0 CprTrkDe80m70pPS
 TrigReport        160      20000      20000          0          0 CaloHitMakerFast
 TrigReport        160      20000      20000          0          0 CaloClusterFast
@@ -1317,6 +1358,7 @@ TrigReport        160          0          0          0          0 CprTrkDe80m70p
 
 TrigReport ---------- Modules in path: cpr_TrkDe_80m70p_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        150      20000      20000          0          0 Prefetch
 TrigReport        150      20000      20000          0          0 CprTrkDe80m70pD0200PS
 TrigReport        150      20000      20000          0          0 CaloHitMakerFast
 TrigReport        150      20000      20000          0          0 CaloClusterFast
@@ -1335,6 +1377,7 @@ TrigReport        150          0          0          0          0 CprTrkDe80m70p
 
 TrigReport ---------- Modules in path: cst_CosmicTrackSeed ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        520      20000      20000          0          0 Prefetch
 TrigReport        520      20000          0      20000          0 CstCosmicTrackSeedPS
 TrigReport        520          0          0          0          0 TrigMakeSD
 TrigReport        520          0          0          0          0 TrigOffSpMakeSH
@@ -1348,6 +1391,7 @@ TrigReport        520          0          0          0          0 CstCosmicTrack
 
 TrigReport ---------- Modules in path: cst_TimeCluster ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        500      20000      20000          0          0 Prefetch
 TrigReport        500      20000          0      20000          0 CstTimeClusterPS
 TrigReport        500          0          0          0          0 TrigMakeSD
 TrigReport        500          0          0          0          0 TrigOffSpMakeSH
@@ -1359,6 +1403,7 @@ TrigReport        500          0          0          0          0 CstTimeCluster
 
 TrigReport ---------- Modules in path: lumiStream ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        800      20000      20000          0          0 Prefetch
 TrigReport        800      20000      20000          0          0 LumiStreamPS
 TrigReport        800      20000      20000          0          0 CaloHitMakerFast
 TrigReport        800      20000      20000          0          0 CaloClusterFast
@@ -1371,16 +1416,19 @@ TrigReport        800      20000          6      19994          0 LumiBuffer
 
 TrigReport ---------- Modules in path: minBias_CDCount ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        610      20000      20000          0          0 Prefetch
 TrigReport        610      20000          0      20000          0 MinBiasCDCountPS
 TrigReport        610          0          0          0          0 MinBiasCDCountFilter
 
 TrigReport ---------- Modules in path: minBias_SDCount ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        600      20000      20000          0          0 Prefetch
 TrigReport        600      20000          0      20000          0 MinBiasSDCountPS
 TrigReport        600          0          0          0          0 MinBiasSDCountFilter
 
 TrigReport ---------- Modules in path: mpr_TrkDe_80m70p_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        275      20000      20000          0          0 Prefetch
 TrigReport        275      20000      20000          0          0 MprTrkDe80m70pD0200PS
 TrigReport        275      20000      20000          0          0 CaloHitMakerFast
 TrigReport        275      20000      20000          0          0 CaloClusterFast
@@ -1392,13 +1440,14 @@ TrigReport        275      20000      20000          0          0 TrigTimeCluste
 TrigReport        275      20000      19849        151          0 MprTrkDe80m70pD0200TCFilter
 TrigReport        275      19849      19849          0          0 TrigRobustMultiHelixFinder
 TrigReport        275      19849      19849          0          0 TrigMprHelixMergerDe
-TrigReport        275      19849       9860       9989          0 MprTrkDe80m70pD0200HSFilter
-TrigReport        275       9860       9860          0          0 TrigMprKSFDe
-TrigReport        275       9860        131       9729          0 MprTrkDe80m70pD0200KSFilter
+TrigReport        275      19849       9724      10125          0 MprTrkDe80m70pD0200HSFilter
+TrigReport        275       9724       9724          0          0 TrigMprKSFDe
+TrigReport        275       9724        131       9593          0 MprTrkDe80m70pD0200KSFilter
 TrigReport        275        131        131          0          0 MprTrkDe80m70pD0200TriggerInfoMerger
 
 TrigReport ---------- Modules in path: tpr_HlxDe_30p_IPA ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        140      20000      20000          0          0 Prefetch
 TrigReport        140      20000      20000          0          0 TprHlxDe30pIPAPS
 TrigReport        140      20000      20000          0          0 CaloHitMakerFast
 TrigReport        140      20000      20000          0          0 CaloClusterFast
@@ -1415,6 +1464,7 @@ TrigReport        140        367        367          0          0 TprHlxDe30pIPA
 
 TrigReport ---------- Modules in path: tpr_HlxDe_30p_IPAPhi ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        141      20000      20000          0          0 Prefetch
 TrigReport        141      20000      20000          0          0 TprHlxDe30pIPAPhiPS
 TrigReport        141      20000      20000          0          0 CaloHitMakerFast
 TrigReport        141      20000      20000          0          0 CaloClusterFast
@@ -1431,6 +1481,7 @@ TrigReport        141         82         82          0          0 TprHlxDe30pIPA
 
 TrigReport ---------- Modules in path: tpr_HlxDe_70m50p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        130      20000      20000          0          0 Prefetch
 TrigReport        130      20000      20000          0          0 TprHlxDe70m50pPS
 TrigReport        130      20000      20000          0          0 CaloHitMakerFast
 TrigReport        130      20000      20000          0          0 CaloClusterFast
@@ -1447,6 +1498,7 @@ TrigReport        130        846        846          0          0 TprHlxDe70m50p
 
 TrigReport ---------- Modules in path: tpr_HlxUe_50m30p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        131      20000      20000          0          0 Prefetch
 TrigReport        131      20000      20000          0          0 TprHlxUe50m30pPS
 TrigReport        131      20000      20000          0          0 CaloHitMakerFast
 TrigReport        131      20000      20000          0          0 CaloClusterFast
@@ -1463,6 +1515,7 @@ TrigReport        131       1080       1080          0          0 TprHlxUe50m30p
 
 TrigReport ---------- Modules in path: tpr_TrkDe_50_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        125      20000      20000          0          0 Prefetch
 TrigReport        125      20000      20000          0          0 TprTrkDe50D0200PS
 TrigReport        125      20000      20000          0          0 CaloHitMakerFast
 TrigReport        125      20000      20000          0          0 CaloClusterFast
@@ -1481,6 +1534,7 @@ TrigReport        125        156        156          0          0 TprTrkDe50D020
 
 TrigReport ---------- Modules in path: tpr_TrkDe_80m70p ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        110      20000      20000          0          0 Prefetch
 TrigReport        110      20000      20000          0          0 TprTrkDe80m70pPS
 TrigReport        110      20000      20000          0          0 CaloHitMakerFast
 TrigReport        110      20000      20000          0          0 CaloClusterFast
@@ -1499,6 +1553,7 @@ TrigReport        110          5          5          0          0 TprTrkDe80m70p
 
 TrigReport ---------- Modules in path: tpr_TrkDe_80m70p_D0200 ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
+TrigReport        100      20000      20000          0          0 Prefetch
 TrigReport        100      20000      20000          0          0 TprTrkDe80m70pD0200PS
 TrigReport        100      20000      20000          0          0 CaloHitMakerFast
 TrigReport        100      20000      20000          0          0 CaloClusterFast
@@ -1706,11 +1761,12 @@ TrigReport          0          0          0          0          0 MinBiasCDCount
 TrigReport      20000      20000          0      20000          0 MinBiasCDCountPS
 TrigReport          0          0          0          0          0 MinBiasSDCountFilter
 TrigReport      20000      20000          0      20000          0 MinBiasSDCountPS
-TrigReport      19849      19849       9860       9989          0 MprTrkDe80m70pD0200HSFilter
-TrigReport       9860       9860        131       9729          0 MprTrkDe80m70pD0200KSFilter
+TrigReport      19849      19849       9724      10125          0 MprTrkDe80m70pD0200HSFilter
+TrigReport       9724       9724        131       9593          0 MprTrkDe80m70pD0200KSFilter
 TrigReport      20000      20000      20000          0          0 MprTrkDe80m70pD0200PS
 TrigReport      20000      20000      19849        151          0 MprTrkDe80m70pD0200TCFilter
 TrigReport        131        131        131          0          0 MprTrkDe80m70pD0200TriggerInfoMerger
+TrigReport    1080000      20000      20000          0          0 Prefetch
 TrigReport      19849      19849        367      19482          0 TprHlxDe30pIPAHSFilter
 TrigReport      20000      20000      20000          0          0 TprHlxDe30pIPAPS
 TrigReport      19849      19849         82      19767          0 TprHlxDe30pIPAPhiHSFilter
@@ -1765,7 +1821,7 @@ TrigReport     780000      20000      20000          0          0 TrigMakePH
 TrigReport     780000      20000      20000          0          0 TrigMakeSD
 TrigReport     780000      20000      20000          0          0 TrigMakeSH
 TrigReport      19849      19849      19849          0          0 TrigMprHelixMergerDe
-TrigReport       9860       9860       9860          0          0 TrigMprKSFDe
+TrigReport       9724       9724       9724          0          0 TrigMprKSFDe
 TrigReport          0          0          0          0          0 TrigOffSpMakePH
 TrigReport          0          0          0          0          0 TrigOffSpMakeSH
 TrigReport      19849      19849      19849          0          0 TrigRobustMultiHelixFinder
@@ -1774,9 +1830,9 @@ TrigReport     140000      20000      20000          0          0 TrigTimeCluste
 TrigReport      20000      20000      20000          0          0 TrigTimeClusterFinderUe
 
 TimeReport ---------- Time summary [sec] -------
-TimeReport CPU = 352.557058 Real = 354.723793
+TimeReport CPU = 347.149674 Real = 358.944382
 
 MemReport  ---------- Memory summary [base-10 MB] ------
-MemReport  VmPeak = 9647.35 VmHWM = 628.453
+MemReport  VmPeak = 9657.59 VmHWM = 622.977
 
 Art has completed and will exit with status 0.
