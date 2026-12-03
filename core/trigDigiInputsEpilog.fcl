@@ -1,3 +1,1 @@
-physics.producers.TrigMakeSH       : { @table::TrigProducers.producers.TrigMakeSHFromDigi       }
-physics.producers.TrigOffSpMakeSH  : { @table::TrigProducers.producers.TrigOffSpMakeSHFromDigi  }
 physics.producers.CaloHitMakerFast : { @table::TrigProducers.producers.CaloHitMakerFastFromDigi }

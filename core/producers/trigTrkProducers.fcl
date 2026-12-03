@@ -10,16 +10,6 @@ TrigTrkProducers : {
     saveWaveforms: false
   }
 
-  TrigMakeSHFromDigi: {
-    @table::TrkHitReco.producers.makeSH
-    MinimumTimeOffSpill : 0
-    MaximumTimeOffSpill : 100000
-    FitType                 : 5
-    FilterHits              : false
-    WriteStrawHitCollection : false
-    StrawDigiADCWaveformCollectionTag : "notUsed"
-  }
-
   TrigMakeSH: {
     @table::TrkHitReco.producers.makeSH
     MinimumTimeOffSpill : 0
@@ -83,15 +73,6 @@ TrigTrkProducers : {
   @table::TrigTrkProducers
   TrigOffSpMakeSH: {
     @table::TrigTrkProducers.TrigMakeSH
-    MinimumTime : 0
-    MaximumTime : 100000
-    MinimumRadius : 0
-    MaximumRadius : 800
-    MinimumEnergy : 0
-    MaximumEnergy : 1
-  }
-  TrigOffSpMakeSHFromDigi: {
-    @table::TrigTrkProducers.TrigMakeSHFromDigi
     MinimumTime : 0
     MaximumTime : 100000
     MinimumRadius : 0
