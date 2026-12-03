@@ -318,10 +318,11 @@ TrigCaloPaths: {
     CaloCluster80Filter, CaloCluster80TriggerInfoMerger
   ]
 
+  # Prescaled calorimeter hits for the source calibration. No digi-count filter: the trigger makes
+  # no calo digis from fragments, and the old cut (at most 5000 calo digis) passed nearly every event
   calo_N0Source: [ @sequence::TrigRecoSequences.cfoDataGen,
     "CaloN0SourcePS",
-    @sequence::TrigRecoSequences.calPrepareHits,
-    "CaloN0SourceFilter"
+    @sequence::TrigRecoSequences.calPrepareHits
   ]
 
 }

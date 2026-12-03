@@ -1085,7 +1085,6 @@ TrigReport    Path ID    Visited     Passed     Failed      Error Name
 TrigReport        700      20000      20000          0          0 Prefetch
 TrigReport        700      20000          0      20000          0 CaloN0SourcePS
 TrigReport        700          0          0          0          0 CaloHitMakerFast
-TrigReport        700          0          0          0          0 CaloN0SourceFilter
 
 TrigReport ---------- Modules in path: calo_NNCE ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
@@ -1675,7 +1674,6 @@ TrigReport      20000      20000          0      20000          0 CaloCosmicFilt
 TrigReport      20000      20000      20000          0          0 CaloCosmicPS
 TrigReport          0          0          0          0          0 CaloCosmicTriggerInfoMerger
 TrigReport     960000      20000      20000          0          0 CaloHitMakerFast
-TrigReport          0          0          0          0          0 CaloN0SourceFilter
 TrigReport      20000      20000          0      20000          0 CaloN0SourcePS
 TrigReport      20000      20000      20000          0          0 CaloNNCEEval
 TrigReport      20000      20000         32      19968          0 CaloNNCEFilter
