@@ -11,7 +11,7 @@ TrigTrkFilters : {
         module_type           : TimeClusterFilter
         timeClusterCollection : "TrkTCSimpleTimeCluster"
         ComboHitCollection    : "TrigComMakeSH"
-        minNStrawHits         : 12
+        minNStrawHits         : 4
         minNPlanes            : 1
         requireCaloCluster    : false
     }
@@ -20,7 +20,7 @@ TrigTrkFilters : {
         module_type    : StrawHitFilter
         shCollTag      : "TrigComMakeSH"
         maxDt          : 40
-        minEDep        : 0.00050000002
+        minEDep        : 0.0007
         minNGoodHits   : 2
         debugMode      : false
         debugBits      : []
