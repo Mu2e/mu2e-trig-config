@@ -148,8 +148,8 @@ TrigTrkProducers : {
       HitBackgroundBits        : ["Background","Noisy","Dead"]
       HitNonNoiseSelectionBits : ["EnergySelection"]
       debugLevel               : 0
-      minNStrawHits            : 8
-      minNPanels               : 2
+      minNStrawHits            : 4
+      minNPanels               : 1
       TimeWindow               : 100
       useTimeWindow            : true
       TimeStep                 : 100
