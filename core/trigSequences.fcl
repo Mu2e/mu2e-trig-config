@@ -369,6 +369,12 @@ TrigTrkOnlyPaths:{
   trk_SH : [ @sequence::TrigRecoSequences.cfoDataGen, TrkSHPS,
     makeSD, TrigComMakeSH, TrkSHStrawHitFilter,
     TrkSHTriggerInfoMerger ]
+  # Basic line reconstruction
+  trk_line_seed : [ @sequence::TrigRecoSequences.cfoDataGen, TrkLineSeedPS,
+    makeSD, TrigComMakeSH, TrkSHStrawHitFilter,
+    TrkTCSimpleTimeCluster, TrkTCTCFilter,
+    TrigCosmicShowerVeto, TrigLineFinder, TrigLineSeedFilter,
+    TrkLineSeedTriggerInfoMerger ]
 }
 
 TrigCrvPaths:{

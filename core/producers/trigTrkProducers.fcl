@@ -96,8 +96,9 @@ TrigTrkProducers : {
 TrigTrkProducers : {
   @table::TrigTrkProducers
 
-  TrkTCTriggerInfoMerger: { module_type: "MergeTriggerInfo" }
-  TrkSHTriggerInfoMerger: { module_type: "MergeTriggerInfo" }
+  TrkTCTriggerInfoMerger      : { module_type: "MergeTriggerInfo" }
+  TrkSHTriggerInfoMerger      : { module_type: "MergeTriggerInfo" }
+  TrkLineSeedTriggerInfoMerger: { module_type: "MergeTriggerInfo" }
 
   # Hit-making for commissioning
   TrigComMakeSH: {
@@ -141,6 +142,30 @@ TrigTrkProducers : {
       useTimeStep              : false
       UseOnlyOnePanel          : false
       UseOnlyOnePlane          : false
+  }
+
+
+  TrigCosmicShowerVeto : { # Produces time clusters passing the cuts
+    module_type : CosmicShowerFilter
+    maxCrossingGap : 2
+    maxSameGap : 1
+    maxTotalSameGap : 1
+    TimeClusterCollection : "TrkTCSimpleTimeCluster"
+    ComboHitCollection : "TrigComMakeSH"
+  }
+
+  # Line finding
+  TrigLineFinder : {
+    module_type : LineFinder
+    ComboHitCollection : "TrigComMakeSH"
+    TimeClusterCollection : "TrigCosmicShowerVeto"
+    NSteps: 0
+    NTSteps: 0
+    StepSize : 0.5
+    t0offset : 0
+    maxDOCA : 10
+    minPeak : 10
+    MaxPairs : 500
   }
 }
 

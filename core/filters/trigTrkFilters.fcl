@@ -6,6 +6,8 @@ TrigTrkFilters : {
         eventModeConfig : [ { eventMode: OnSpill prescale:-1 }, { eventMode: OffSpill prescale:-1 } ]}
     TrkSHPS   : { module_type : PrescaleEvent
         eventModeConfig : [ { eventMode: OnSpill prescale:-1 }, { eventMode: OffSpill prescale:-1 } ]}
+    TrkLineSeedPS : { module_type : PrescaleEvent
+        eventModeConfig : [ { eventMode: OnSpill prescale:-1 }, { eventMode: OffSpill prescale:-1 } ]}
 
     TrkTCTCFilter: {
         module_type           : TimeClusterFilter
@@ -25,6 +27,20 @@ TrigTrkFilters : {
         debugMode      : false
         debugBits      : []
         fillHistograms : false
+    }
+
+    TrigLineSeedFilter: {
+      module_type: "CosmicSeedFilter"
+      CosmicTrackSeedCollection: "TrigLineFinder"
+      cosmicseedFitFlag: [
+        "HelixOK",
+        "HelixConverged"
+      ]
+      debugLevel: 0
+      minNStrawHits : 6
+      minFracStrawHits : 0.75
+      maxTheta : 1
+      minNPanelStereo : 5
     }
 }
 
