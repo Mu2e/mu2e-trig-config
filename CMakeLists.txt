@@ -40,17 +40,39 @@ install(DIRECTORY python DESTINATION .)
 cet_script(python/generateMenuFromJSON.py)
 
 # generate fcl files from menu files in the repo, and install in fcl/mu2e-trig-config/gen
-add_custom_command(
-    OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/.gen_ran_marker  # Dummy file to mark completion
+# The generator runs once at configure time, so the generated files exist when install_fhicl lists them below,
+# and again at build time only when a menu file or the generator changes.
+file(GLOB menuFiles CONFIGURE_DEPENDS ${CMAKE_CURRENT_SOURCE_DIR}/data/*.json)
+
+execute_process(
     COMMAND ./genWrapper
             ${CMAKE_BINARY_DIR}/gen
     WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/python
+    RESULT_VARIABLE generateMenuResult
+)
+if(NOT generateMenuResult EQUAL 0)
+    message(FATAL_ERROR "generateMenuFromJSON.py failed (${generateMenuResult})")
+endif()
+
+file(GLOB generatedFclFiles ${CMAKE_BINARY_DIR}/gen/*.fcl)
+if(NOT generatedFclFiles)
+    message(FATAL_ERROR "generateMenuFromJSON.py wrote no fcl files to ${CMAKE_BINARY_DIR}/gen")
+endif()
+
+add_custom_command(
+    OUTPUT ${generatedFclFiles}
+    COMMAND ./genWrapper
+            ${CMAKE_BINARY_DIR}/gen
+    WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/python
+    DEPENDS ${menuFiles}
+            ${CMAKE_CURRENT_SOURCE_DIR}/python/generateMenuFromJSON.py
+            ${CMAKE_CURRENT_SOURCE_DIR}/python/genWrapper
     COMMENT "Running generateMenuFromJSON.py"
 )
 
 add_custom_target(
     generateMenuFromJSON
-    ALL # <-- This keyword makes it run every time the main build command is executed
-    DEPENDS ${CMAKE_CURRENT_BINARY_DIR}/.gen_ran_marker
+    ALL
+    DEPENDS ${generatedFclFiles}
   )
 install_fhicl(SUBDIRS ${CMAKE_BINARY_DIR}/gen   SUBDIRNAME mu2e-trig-config/gen)
