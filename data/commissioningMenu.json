@@ -23,6 +23,13 @@
                                  {"eventMode":"OffSpill", "prescale":1, "streams": [ "cosmics_main" ]}]
         },
 
+        "trk_line_seed"  :{
+            "bit" : 1020,
+            "enabled": 1,
+            "eventModeConfig" : [{"eventMode":"OnSpill", "prescale":1, "streams": [ "physics_main", "dqm_trigger" ]},
+                                 {"eventMode":"OffSpill", "prescale":1, "streams": [ "cosmics_main" ]}]
+        },
+
         "calo_hits"  :{
             "bit" : 1100,
             "enabled": 1,
