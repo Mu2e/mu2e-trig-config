@@ -269,12 +269,10 @@ class RunLog:
             clauses.append("rt.name = %s")
             params.append(run_type)
         if run_status:
-            clauses.append(
-                """CASE lt.type_id
+            clauses.append("""CASE lt.type_id
                     WHEN 0 THEN 'halt' WHEN 1 THEN 'completed' WHEN 2 THEN 'error'
                     WHEN 3 THEN 'pause' WHEN 4 THEN 'resume' WHEN 5 THEN 'start'
-                    ELSE 'unknown' END = %s"""
-            )
+                    ELSE 'unknown' END = %s""")
             params.append(run_status)
         if subsystem:
             clauses.append("sub.subsystems_list ILIKE %s")
