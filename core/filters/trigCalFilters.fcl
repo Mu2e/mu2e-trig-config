@@ -181,20 +181,6 @@ TrigCalFilters:{
     module_type: "CaloClusterCounterFilter"
   }
 
-  CaloN0SourceFilter: {
-      caloDigiCollection: "CaloDigiMaker"
-      maxCaloEnergy: -1
-      maxNCaloDigi: 5000
-      maxNStrawDigi: -1
-      minNCaloDigi: -1
-      minNStrawDigi: -1
-      module_type: "DigiFilter"
-      strawDigiCollection: "notUsed"
-      triggerPath: "minBiasCaloDigiCount"
-      useCaloDigi: true
-      useStrawDigi: false
-   }
-
 }
 
 END_PROLOG
