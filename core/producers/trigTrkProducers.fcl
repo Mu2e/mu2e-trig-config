@@ -3,7 +3,7 @@ BEGIN_PROLOG
 TrigTrkProducers : {
   TrigMakeSD: {
     @table::DAQ.producers.makeSD
-    saveWaveforms: false
+    saveWaveforms: true
   }
 
   TrigMakeSHFromDigi: {
@@ -118,7 +118,7 @@ TrigTrkProducers : {
   # Hit-making for commissioning
   TrigComMakeSH: {
       @table::TrkHitReco.producers.makeSH
-      FitType                           : 5 # firmware fit; TrigMakeSD does not save waveforms
+      FitType                           : 1 # 1 = Offline fit; 5 = firmware fit (does not read waveforms)
       FilterHits                        : false
       WriteStrawHitCollection           : true
       MinimumTime                       : 0
@@ -128,7 +128,7 @@ TrigTrkProducers : {
       MinimumRadius                     : 350.0
       MaximumRadius                     : 750.0
       StrawDigiCollectionTag            : "TrigMakeSD"
-      StrawDigiADCWaveformCollectionTag: "notUsed"
+      StrawDigiADCWaveformCollectionTag : "TrigMakeSD"
       ProtonBunchTimeTag                : "EWMProducer"
       EventWindowMarker                 : "EWMProducer"
       UseCalorimeter                    : false
@@ -149,7 +149,8 @@ TrigTrkProducers : {
       HitBackgroundBits        : ["Background","Noisy","Dead"]
       HitNonNoiseSelectionBits : ["EnergySelection"]
       debugLevel               : 0
-      minNStrawHits            : 4
+      minNStrawHits            : 12
+      minNGoodStrawHits        : 2
       minNPanels               : 1
       TimeWindow               : 100
       useTimeWindow            : true
