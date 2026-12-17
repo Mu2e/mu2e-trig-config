@@ -3,32 +3,38 @@ BEGIN_PROLOG
 TrigMprProducers : {
   TrigRobustMultiHelixFinder : {
     module_type   : RobustMultiHelixFinder
-    ComboHitCollection      : "TrigFlagPH"
-    TimeClusterCollection   : "TrigTimeClusterFinder"
-    Helicities              : [-1,1]
-    MinDRCircle             : 40
-    MinRadCircle            : 150
-    MaxRadCircle            : 350
-    MinDXY2Circle           : 1600
-    ClusteringPhiBin        : 0.1
-    ClusteringMinBin        : 30
-    TargetCon               : false
-    TargetRadius            : 150
-    MinDPDZSlope            : 150
-    MaxDPDZSlope            : 350
-    DPDZStep                : 25
-    MaxDPhiHelInit          : 1.0
-    MaxDPhiHelFit           : 0.7
-    MaxDTHelFit             : 25
-    CaloClusterMinE         : 30
-    CaloClusterWeight       : 5
-    MaxChi2Hit              : 50
-    MinDZTrk                : 1500
-    FitCircleStrategy       : "ChiSquared"  # this is just a guess FIXME
-    MinStrawHits            : 10
-    NMaxTrkIter             : 3
-    DiagLevel               : 0
-    maxEDepAvg              : @local::TrigTrkProducers.TrigHelixFinderParams.maxEDepAvg
+    ComboHitCollection     : "TrigFlagPH"
+    CaloClusterCollection  : "CaloClusterFast"
+    Helicities             : [-1, 1]
+    SelectionBits          : [ "EnergySelection", "TimeSelection", "RadiusSelection" ]
+    BackgroundBits         : [ @sequence::TrkPatRec.PatRecBackground ]
+    WindowWidth            : 40
+    WindowStride           : 10
+    NMaxTrkIter            : 3
+    MinRadCircle           : 150
+    MaxRadCircle           : 500
+    MinDZCircle            : 100
+    MinDXY2Circle          : 1000
+    MinDpdz                : 0.001
+    MaxDpdz                : 0.01
+    SeedBudget             : 250
+    MaxDRCircle            : 100
+    MaxDphi                : 0.7
+    SelHitRatio            : 0.65
+    ResCRad                : 0.05
+    ResCPerp               : 0.05
+    MaxChi2Recover         : 6
+    MaxChi2Remove          : 6
+    MinComboHits           : 5
+    MinnTotHits            : 10
+    ThresholdDir           : 3
+    CaloClusterMinE        : 20
+    CaloClusterWeight      : 5
+    CaloClustermaxDT       : 40
+    CaloClusterChi2        : 9
+    CaloClusterXYerr       : 55
+    CaloClusterRmin        : 380
+    CaloClusterRefN        : 25
   }
   TrigMprHelixMergerDe: {
     HelixFinders: [ "TrigRobustMultiHelixFinder:Positive", "TrigRobustMultiHelixFinder:Negative" ]
