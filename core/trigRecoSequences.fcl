@@ -11,6 +11,7 @@ TrigRecoSequences:{
    #track fitting, where Offline may override to append MC matching
    aprKSFDeSequence : [ TrigAprKSF ]
    aprKSFUeSequence : [ TrigAprUeKSF ]
+   gprKSFDeSequence : [ TrigGprKSF ]
    cprKSFDeSequence : [ TrigCalSeedFitDe ]
    mprKSFDeSequence : [ TrigMprKSFDe ]
    tprKSFDeSequence : [ TrigKSFDe ]

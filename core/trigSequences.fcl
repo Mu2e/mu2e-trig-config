@@ -258,6 +258,41 @@ TrigTrkPaths:{
 
 }
 
+TrigGprPaths:{
+  #####################
+  # GPR (GNN pattern recognition) algorithm paths: APR cuts with the GNN helix finder, see core/filters/trigGprFilters.fcl.
+  # Opt-in: defined here, but only in the physics trigger_paths of a menu that lists them.
+
+  gpr_TrkDe_80m70p        : [ @sequence::TrigRecoSequences.cfoDataGen,
+    GprTrkDe80m70pPS, @sequence::TrigRecoSequences.calReco,
+    @sequence::TrigRecoSequences.trkPrepareHits,
+    TrigTZClusterFinder, TrigCalTimePeakFinder, TrigGprMergedTimeClusters,
+    GprTrkDe80m70pTCFilter, TrigGprHelixFinder, TrigGprHelixMerger,
+    GprTrkDe80m70pHSFilter, @sequence::TrigRecoSequences.gprKSFDeSequence,
+    GprTrkDe80m70pKSFilter, GprTrkDe80m70pTriggerInfoMerger ]
+  gpr_TrkDe_80m70p_D0200  : [ @sequence::TrigRecoSequences.cfoDataGen,
+    GprTrkDe80m70pD0200PS, @sequence::TrigRecoSequences.calReco,
+    @sequence::TrigRecoSequences.trkPrepareHits,
+    TrigTZClusterFinder, TrigCalTimePeakFinder, TrigGprMergedTimeClusters,
+    GprTrkDe80m70pD0200TCFilter, TrigGprHelixFinder, TrigGprHelixMerger,
+    GprTrkDe80m70pD0200HSFilter, @sequence::TrigRecoSequences.gprKSFDeSequence,
+    GprTrkDe80m70pD0200KSFilter, GprTrkDe80m70pD0200TriggerInfoMerger ]
+  gpr_TrkDe_75m70p        : [ @sequence::TrigRecoSequences.cfoDataGen,
+    GprTrkDe75m70pPS, @sequence::TrigRecoSequences.calReco,
+    @sequence::TrigRecoSequences.trkPrepareHits,
+    TrigTZClusterFinder, TrigCalTimePeakFinder, TrigGprMergedTimeClusters,
+    GprTrkDe75m70pTCFilter, TrigGprHelixFinder, TrigGprHelixMerger,
+    GprTrkDe75m70pHSFilter, @sequence::TrigRecoSequences.gprKSFDeSequence,
+    GprTrkDe75m70pKSFilter, GprTrkDe75m70pTriggerInfoMerger ]
+  gpr_TrkDe_75m70p_D0200  : [ @sequence::TrigRecoSequences.cfoDataGen,
+    GprTrkDe75m70pD0200PS, @sequence::TrigRecoSequences.calReco,
+    @sequence::TrigRecoSequences.trkPrepareHits,
+    TrigTZClusterFinder, TrigCalTimePeakFinder, TrigGprMergedTimeClusters,
+    GprTrkDe75m70pD0200TCFilter, TrigGprHelixFinder, TrigGprHelixMerger,
+    GprTrkDe75m70pD0200HSFilter, @sequence::TrigRecoSequences.gprKSFDeSequence,
+    GprTrkDe75m70pD0200KSFilter, GprTrkDe75m70pD0200TriggerInfoMerger ]
+}
+
 TrigCaloPaths: {
   calo_hits: [ @sequence::TrigRecoSequences.cfoDataGen,
     CaloHitsPS, CaloHitFilter1, CaloHitsTriggerInfoMerger
@@ -390,6 +425,7 @@ TrigDAQPaths : {
 TrigSequences:{
   #@table::TrigRecoSequences
   @table::TrigTrkPaths
+  @table::TrigGprPaths
   @table::TrigTrkOnlyPaths
   @table::TrigCaloPaths
   @table::TrigCstPaths

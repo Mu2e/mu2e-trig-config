@@ -1,0 +1,41 @@
+# GPR: GNN pattern recognition. Same chain as APR with the AgnosticHelixFinder replaced by the
+# graph-network helix finder (GNNHelixFinder) run on merged tracker (TZ) and calorimeter time-peak clusters.
+# The shared TrigTZClusterFinder is used (clusterThresh 10, set in trigAprProducers.fcl).
+# Producer blocks come from Offline/TrkPatRec/fcl/GNNHelixFinder.fcl (included in trigProducers.fcl).
+BEGIN_PROLOG
+
+TrigGprProducers : {
+  TrigGprMergedTimeClusters : { @table::TrkPatRecGNN.producers.TrigMergedTimeClusters
+    timeClusterTags : [ "TrigTZClusterFinder", "TrigCalTimePeakFinder" ]
+  }
+
+  TrigGprHelixFinder : { @table::TrkPatRecGNN.producers.TrigGNNHelixFinder
+    timeClusterTag : "TrigGprMergedTimeClusters"
+  }
+
+  TrigGprHelixMerger : { @table::TrkPatRecGNN.producers.TrigGNNHelixMerger
+    HelixFinders : [ "TrigGprHelixFinder" ]
+  }
+
+  # KalSeed fit of the GPR helices: the APR fit with the input collection replaced
+  TrigGprKSF : { @table::TrigAprProducers.TrigAprKSF
+    ModuleSettings : { @table::TrigAprProducers.TrigAprKSF.ModuleSettings
+      HelixSeedCollections : [ "TrigGprHelixMerger" ]
+    }
+  }
+
+  GprTrkDe80m70pD0200TriggerInfoMerger: {
+    module_type: "MergeTriggerInfo"
+  }
+  GprTrkDe75m70pD0200TriggerInfoMerger: {
+    module_type: "MergeTriggerInfo"
+  }
+  GprTrkDe80m70pTriggerInfoMerger: {
+    module_type: "MergeTriggerInfo"
+  }
+  GprTrkDe75m70pTriggerInfoMerger: {
+    module_type: "MergeTriggerInfo"
+  }
+}
+
+END_PROLOG
