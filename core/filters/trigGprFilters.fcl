@@ -4,6 +4,11 @@
 #   HelixFilter: minNStrawHits 8, minHitRatio 0.2, maxChi2XY / maxChi2PhiZ 16, minAbsLambda 30 (both helicity selections)
 #   KalSeedFilter: minNStrawHits 8 (both KalSeedCuts)
 # The time-cluster filter sees the merged tracker + calorimeter clusters; its cut is the APR one.
+#
+# Validity: the GPR helix / KalSeed cuts are the APR cuts loosened, and were tuned on the Run 1A (reduced) tracker only;
+# the same values are used in the Run 2 (nominal tracker) setup. The Run 2 rate has to be measured (the paths without
+# the D0200 cut accept far more events than the apr_ paths on a nominal-tracker sample) and the cuts re-tuned before
+# a gpr_ path enters a Run 2 menu.
 BEGIN_PROLOG
 
 TrigGprConfig : {
