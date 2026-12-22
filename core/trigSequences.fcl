@@ -383,6 +383,11 @@ TrigTrkOnlyPaths:{
     TrkTCSimpleTimeCluster, TrkTCTCFilter,
     TrigCosmicShowerVeto, TrigLineFinder, TrigLineSeedFilter,
     TrkLineSeedTriggerInfoMerger ]
+  trk_line_track : [ @sequence::TrigRecoSequences.cfoDataGen, TrkLineTrackPS,
+    TrigMakeSD, TrigComMakeSH, TrkSHStrawHitFilter,
+    TrkTCSimpleTimeCluster, TrkTCTCFilter,
+    TrigCosmicShowerVeto, TrigLineFinder, TrigLineSeedFilter,
+    TrigKKLine, TrigLineTrackFilter, TrkLineTrackTriggerInfoMerger ]
 }
 
 TrigCrvPaths:{

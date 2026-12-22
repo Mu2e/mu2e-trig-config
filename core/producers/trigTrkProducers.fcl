@@ -111,9 +111,10 @@ TrigTrkProducers : {
 TrigTrkProducers : {
   @table::TrigTrkProducers
 
-  TrkTCTriggerInfoMerger      : { module_type: "MergeTriggerInfo" }
-  TrkSHTriggerInfoMerger      : { module_type: "MergeTriggerInfo" }
-  TrkLineSeedTriggerInfoMerger: { module_type: "MergeTriggerInfo" }
+  TrkTCTriggerInfoMerger       : { module_type: "MergeTriggerInfo" }
+  TrkSHTriggerInfoMerger       : { module_type: "MergeTriggerInfo" }
+  TrkLineSeedTriggerInfoMerger : { module_type: "MergeTriggerInfo" }
+  TrkLineTrackTriggerInfoMerger: { module_type: "MergeTriggerInfo" }
 
   # Hit-making for commissioning
   TrigComMakeSH: {
@@ -182,6 +183,22 @@ TrigTrkProducers : {
     maxDOCA : 10
     minPeak : 10
     MaxPairs : 500
+  }
+
+  # Line fitting
+  TrigKKLine : {
+    module_type : KinematicLineFit
+    @table::Mu2eKinKal.producers.KLSeedFit
+    ModuleSettings : {
+      @table::Mu2eKinKal.producers.KLSeedFit.ModuleSettings
+      CosmicTrackSeedCollections : ["TrigLineFinder"]
+      ComboHitCollection : "TrigComMakeSH"
+      CaloClusterCollection : "CaloClusterFast"
+    }
+    KKFitSettings : {
+      @table::Mu2eKinKal.producers.KLSeedFit.KKFitSettings
+      UseCaloCluster : false
+    }
   }
 }
 
