@@ -6,6 +6,7 @@ TrigAprProducers : {
     ccCollLabel                : "CaloClusterFast"
     radSelect                  : 0
     protonTCs                  : true
+    clusterThresh              : @local::TrigTrkConfig.Apr.TZClusterThresh
   }
 
   TrigAprHelixFinder: { @table::CalPatRec.producers.AgnosticHelixFinder
