@@ -61,5 +61,6 @@ outputs : {
 }
 
 #include "mu2e-trig-config/core/trigDigiInputsEpilog.fcl"
+#include "mu2e-trig-config/core/trigOnDigisEpilog.fcl"
 #include "Production/Validation/database.fcl"
 #include "Production/JobConfig/reco/drop_trigger.fcl"

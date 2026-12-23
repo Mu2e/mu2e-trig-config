@@ -312,6 +312,7 @@ def generateOffline(menuFile, evtMode, outdir, doIt=False, verbose=False):
 
     trig_prolog_files = [
         srcDir + "core/trigDigiInputsEpilog.fcl",
+        srcDir + "core/trigOnDigisEpilog.fcl",
         srcDir + "core/trigFilters.fcl",
         srcDir + "core/trigProducers.fcl",
         srcDir + "core/trigSequences.fcl",

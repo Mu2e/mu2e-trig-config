@@ -1,0 +1,6 @@
+# For jobs that run the trigger on an input file that already holds straw digis (makeSD),
+# e.g. re-running the trigger on simulated digis. The trigger's makeSD unpacks tracker
+# fragments; with none in the input it would put an empty makeSD collection in this process,
+# which hides the input digis from the trigger. Don't include this in digitization jobs,
+# where makeSD is the simulated digitizer.
+physics.producers.makeSD : { module_type : NullProducer }

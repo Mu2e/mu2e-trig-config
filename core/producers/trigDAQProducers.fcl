@@ -3,7 +3,10 @@ BEGIN_PROLOG
 TrigDAQProducers : {
   EWMProducer : {
     module_type : EventHeaderFromCFOFragment
-    cfoTag : "daq:CFO"
+    # Select the CFO fragments by instance name, from any module label or process: the event
+    # builder makes daq:CFO, and the files written by the aggregator (e.g. kpp_trk) hold
+    # fragmentAggregator:CFO
+    cfoInstance : "CFO"
     createEWM : true
     diagLevel : 0
   }
