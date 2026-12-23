@@ -1,0 +1,128 @@
+# GPR (GNN pattern recognition) filters. Each Gpr<X> filter is the APR filter Apr<X> (same momentum / d0 windows and
+# cuts) re-targeted to the GPR collections, with the looser helix and KalSeed hit/shape cuts that the GNN finder needs
+# (its helices of short tracks have poorer helix parameters):
+#   HelixFilter: minNStrawHits 8, minHitRatio 0.2, maxChi2XY / maxChi2PhiZ 16, minAbsLambda 30 (both helicity selections)
+#   KalSeedFilter: minNStrawHits 8 (both KalSeedCuts)
+# The time-cluster filter sees the merged tracker + calorimeter clusters; its cut is the APR one.
+#
+# Validity: the GPR helix / KalSeed cuts are the APR cuts loosened, and were tuned on the Run 1A (reduced) tracker only;
+# the same values are used in the Run 2 (nominal tracker) setup. The Run 2 rate has to be measured (the paths without
+# the D0200 cut accept far more events than the apr_ paths on a nominal-tracker sample) and the cuts re-tuned before
+# a gpr_ path enters a Run 2 menu.
+BEGIN_PROLOG
+
+TrigGprConfig : {
+  HSCuts : {
+    minNStrawHits : 8
+    minHitRatio   : 0.2
+    maxChi2XY     : 16
+    maxChi2PhiZ   : 16
+    minAbsLambda  : 30
+  }
+  KSMinNStrawHits : 8
+}
+
+TrigGprFilters : {
+  GprTrkDe80m70pPS : { @table::TrigAprFilters.AprTrkDe80m70pPS }
+  GprTrkDe80m70pTCFilter : { @table::TrigAprFilters.AprTrkDe80m70pTCFilter
+    timeClusterCollection : "TrigGprMergedTimeClusters"
+  }
+  GprTrkDe80m70pHSFilter : { @table::TrigAprFilters.AprTrkDe80m70pHSFilter
+    helixSeedCollection : "TrigGprHelixMerger"
+    posHelicitySelection : { @table::TrigAprFilters.AprTrkDe80m70pHSFilter.posHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+    negHelicitySelection : { @table::TrigAprFilters.AprTrkDe80m70pHSFilter.negHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+  }
+  GprTrkDe80m70pKSFilter : { @table::TrigAprFilters.AprTrkDe80m70pKSFilter
+    kalSeedCollections : [ "TrigGprKSF" ]
+    KalSeedCuts : [
+      { @table::TrigAprFilters.AprTrkDe80m70pKSFilter.KalSeedCuts[0]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      },
+      { @table::TrigAprFilters.AprTrkDe80m70pKSFilter.KalSeedCuts[1]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      }
+    ]
+  }
+
+  GprTrkDe80m70pD0200PS : { @table::TrigAprFilters.AprTrkDe80m70pD0200PS }
+  GprTrkDe80m70pD0200TCFilter : { @table::TrigAprFilters.AprTrkDe80m70pD0200TCFilter
+    timeClusterCollection : "TrigGprMergedTimeClusters"
+  }
+  GprTrkDe80m70pD0200HSFilter : { @table::TrigAprFilters.AprTrkDe80m70pD0200HSFilter
+    helixSeedCollection : "TrigGprHelixMerger"
+    posHelicitySelection : { @table::TrigAprFilters.AprTrkDe80m70pD0200HSFilter.posHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+    negHelicitySelection : { @table::TrigAprFilters.AprTrkDe80m70pD0200HSFilter.negHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+  }
+  GprTrkDe80m70pD0200KSFilter : { @table::TrigAprFilters.AprTrkDe80m70pD0200KSFilter
+    kalSeedCollections : [ "TrigGprKSF" ]
+    KalSeedCuts : [
+      { @table::TrigAprFilters.AprTrkDe80m70pD0200KSFilter.KalSeedCuts[0]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      },
+      { @table::TrigAprFilters.AprTrkDe80m70pD0200KSFilter.KalSeedCuts[1]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      }
+    ]
+  }
+
+  GprTrkDe75m70pPS : { @table::TrigAprFilters.AprTrkDe75m70pPS }
+  GprTrkDe75m70pTCFilter : { @table::TrigAprFilters.AprTrkDe75m70pTCFilter
+    timeClusterCollection : "TrigGprMergedTimeClusters"
+  }
+  GprTrkDe75m70pHSFilter : { @table::TrigAprFilters.AprTrkDe75m70pHSFilter
+    helixSeedCollection : "TrigGprHelixMerger"
+    posHelicitySelection : { @table::TrigAprFilters.AprTrkDe75m70pHSFilter.posHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+    negHelicitySelection : { @table::TrigAprFilters.AprTrkDe75m70pHSFilter.negHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+  }
+  GprTrkDe75m70pKSFilter : { @table::TrigAprFilters.AprTrkDe75m70pKSFilter
+    kalSeedCollections : [ "TrigGprKSF" ]
+    KalSeedCuts : [
+      { @table::TrigAprFilters.AprTrkDe75m70pKSFilter.KalSeedCuts[0]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      },
+      { @table::TrigAprFilters.AprTrkDe75m70pKSFilter.KalSeedCuts[1]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      }
+    ]
+  }
+
+  GprTrkDe75m70pD0200PS : { @table::TrigAprFilters.AprTrkDe75m70pD0200PS }
+  GprTrkDe75m70pD0200TCFilter : { @table::TrigAprFilters.AprTrkDe75m70pD0200TCFilter
+    timeClusterCollection : "TrigGprMergedTimeClusters"
+  }
+  GprTrkDe75m70pD0200HSFilter : { @table::TrigAprFilters.AprTrkDe75m70pD0200HSFilter
+    helixSeedCollection : "TrigGprHelixMerger"
+    posHelicitySelection : { @table::TrigAprFilters.AprTrkDe75m70pD0200HSFilter.posHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+    negHelicitySelection : { @table::TrigAprFilters.AprTrkDe75m70pD0200HSFilter.negHelicitySelection
+      @table::TrigGprConfig.HSCuts
+    }
+  }
+  GprTrkDe75m70pD0200KSFilter : { @table::TrigAprFilters.AprTrkDe75m70pD0200KSFilter
+    kalSeedCollections : [ "TrigGprKSF" ]
+    KalSeedCuts : [
+      { @table::TrigAprFilters.AprTrkDe75m70pD0200KSFilter.KalSeedCuts[0]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      },
+      { @table::TrigAprFilters.AprTrkDe75m70pD0200KSFilter.KalSeedCuts[1]
+        minNStrawHits : @local::TrigGprConfig.KSMinNStrawHits
+      }
+    ]
+  }
+
+}
+
+END_PROLOG

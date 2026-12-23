@@ -10,6 +10,7 @@
 #include "Offline/CalPatRec/fcl/prolog.fcl"
 #include "Offline/TrkReco/fcl/Particle.fcl"
 #include "Offline/CosmicReco/fcl/prolog.fcl"
+#include "Offline/TrkPatRec/fcl/GNNHelixFinder.fcl"
 #include "Offline/DAQ/fcl/prolog.fcl"
 
 #include "mu2e-trig-config/core/producers/trigDAQProducers.fcl"
@@ -19,6 +20,7 @@
 #include "mu2e-trig-config/core/producers/trigTprProducers.fcl"
 #include "mu2e-trig-config/core/producers/trigCprProducers.fcl"
 #include "mu2e-trig-config/core/producers/trigAprProducers.fcl"
+#include "mu2e-trig-config/core/producers/trigGprProducers.fcl"
 #include "mu2e-trig-config/core/producers/trigMprProducers.fcl"
 #include "mu2e-trig-config/core/producers/trigCstProducers.fcl"
 
@@ -32,6 +34,7 @@ TrigProducers : {
     @table::TrigTprProducers
     @table::TrigCprProducers
     @table::TrigAprProducers
+    @table::TrigGprProducers
     @table::TrigCstProducers
     @table::TrigMprProducers
   }
