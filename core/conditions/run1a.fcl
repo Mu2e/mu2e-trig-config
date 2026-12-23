@@ -41,6 +41,7 @@ TrigTrkConfig.Apr.HelixFinder.maxPhiZResidual      @protect_ignore: 3
 TrigTrkConfig.Apr.HelixFinder.maxHelixCandidates   @protect_ignore: 3
 TrigTrkConfig.Apr.HelixFinder.acceptHelixStrawHits @protect_ignore: 20
 TrigTrkConfig.Apr.HelixFinder.targetRefitSigma     @protect_ignore: 100
+TrigTrkConfig.Apr.TZClusterThresh @protect_ignore: 10 # TrigTZClusterFinder clusterThresh (as Offline reco run1a_epilog)
 
 TrigTrkConfig.Apr.TCMinNStrawHits @protect_ignore: 10
 TrigTrkConfig.Apr.HSMinNStrawHits @protect_ignore: 10
