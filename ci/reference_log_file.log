@@ -417,7 +417,6 @@ lumiStream:TrigFlagPH:DeltaFinder                                               
 lumiStream:TrigTZClusterFinder:TZClusterFinder                                     1.7851e-05    9.13818e-05   0.000691477   6.71475e-05   7.36242e-05     20000   
 lumiStream:LumiBuffer:LumiStreamFilter                                             3.4842e-05    3.75244e-05   0.000380347   3.6962e-05    3.39224e-06     20000   
 calo_N0Source:CaloN0SourcePS:PrescaleEvent                                          2.53e-06     3.09649e-06    1.127e-05     3.05e-06     4.03237e-07     20000   
-minBias_CDCount:MinBiasCDCountPS:PrescaleEvent                                      1.61e-06     1.92419e-06    9.011e-06     1.89e-06     2.77794e-07     20000   
 minBias_SDCount:MinBiasSDCountPS:PrescaleEvent                                      1.48e-06     1.77478e-06    1.291e-05     1.73e-06     3.03161e-07     20000   
 cst_CosmicTrackSeed:CstCosmicTrackSeedPS:PrescaleEvent                              1.45e-06     1.73597e-06    1.032e-05     1.69e-06     2.72758e-07     20000   
 apr_TC_calo:AprTCCaloPS:PrescaleEvent                                               1.49e-06     1.72845e-06    1.703e-05     1.69e-06     2.99282e-07     20000   
@@ -717,7 +716,6 @@ TrigReport        510      20000          0      20000          0 apr_TC
 TrigReport        511      20000       2078      17922          0 apr_TC_calo
 TrigReport        520      20000          0      20000          0 cst_CosmicTrackSeed
 TrigReport        600      20000          0      20000          0 minBias_SDCount
-TrigReport        610      20000          0      20000          0 minBias_CDCount
 TrigReport        700      20000          0      20000          0 calo_N0Source
 TrigReport        800      20000          6      19994          0 lumiStream
 
@@ -1087,7 +1085,6 @@ TrigReport    Path ID    Visited     Passed     Failed      Error Name
 TrigReport        700      20000      20000          0          0 Prefetch
 TrigReport        700      20000          0      20000          0 CaloN0SourcePS
 TrigReport        700          0          0          0          0 CaloHitMakerFast
-TrigReport        700          0          0          0          0 CaloN0SourceFilter
 
 TrigReport ---------- Modules in path: calo_NNCE ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
@@ -1414,11 +1411,8 @@ TrigReport        800      20000      20000          0          0 TrigFlagPH
 TrigReport        800      20000      20000          0          0 TrigTZClusterFinder
 TrigReport        800      20000          6      19994          0 LumiBuffer
 
-TrigReport ---------- Modules in path: minBias_CDCount ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
 TrigReport        610      20000      20000          0          0 Prefetch
-TrigReport        610      20000          0      20000          0 MinBiasCDCountPS
-TrigReport        610          0          0          0          0 MinBiasCDCountFilter
 
 TrigReport ---------- Modules in path: minBias_SDCount ------------
 TrigReport    Path ID    Visited     Passed     Failed      Error Name
@@ -1680,7 +1674,6 @@ TrigReport      20000      20000          0      20000          0 CaloCosmicFilt
 TrigReport      20000      20000      20000          0          0 CaloCosmicPS
 TrigReport          0          0          0          0          0 CaloCosmicTriggerInfoMerger
 TrigReport     960000      20000      20000          0          0 CaloHitMakerFast
-TrigReport          0          0          0          0          0 CaloN0SourceFilter
 TrigReport      20000      20000          0      20000          0 CaloN0SourcePS
 TrigReport      20000      20000      20000          0          0 CaloNNCEEval
 TrigReport      20000      20000         32      19968          0 CaloNNCEFilter
@@ -1757,8 +1750,6 @@ TrigReport          0          0          0          0          0 CstTimeCluster
 TrigReport          0          0          0          0          0 CstTimeClusterTriggerInfoMerger
 TrigReport      20000      20000          6      19994          0 LumiBuffer
 TrigReport      20000      20000      20000          0          0 LumiStreamPS
-TrigReport          0          0          0          0          0 MinBiasCDCountFilter
-TrigReport      20000      20000          0      20000          0 MinBiasCDCountPS
 TrigReport          0          0          0          0          0 MinBiasSDCountFilter
 TrigReport      20000      20000          0      20000          0 MinBiasSDCountPS
 TrigReport      19849      19849       9724      10125          0 MprTrkDe80m70pD0200HSFilter

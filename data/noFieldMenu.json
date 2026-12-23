@@ -107,13 +107,6 @@
                                  {"eventMode":"OffSpill", "prescale":10000, "streams": [ "cosmics_main", "physics_minBias" ]}]
         },
 
-        "minBias_CDCount":{
-            "bit" : 610 ,
-            "enabled": 1,
-            "eventModeConfig" : [{"eventMode":"OnSpill", "prescale":10000, "streams": [ "physics_minBias" ]},
-                                 {"eventMode":"OffSpill", "prescale":10000, "streams": [ "cosmics_main", "physics_minBias" ]}]
-        },
-
         "calo_N0Source":{
             "bit" : 700 ,
             "enabled": 1,
