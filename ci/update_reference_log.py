@@ -45,7 +45,10 @@ def trim_log(text):
         match = ART_EXIT.match(line)
         if match:
             if match.group(1) != "0":
-                sys.exit("Art exited with status %s, not updating the reference" % match.group(1))
+                sys.exit(
+                    "Art exited with status %s, not updating the reference"
+                    % match.group(1)
+                )
             return "".join(lines[: index + 1])
     sys.exit("No art exit status line found in the log, not updating the reference")
 
@@ -54,19 +57,31 @@ def trim_log(text):
 # Produce the log by running the trigger test locally
 def make_local_log(repo, workdir):
     if shutil.which("mu2e") is None:
-        sys.exit("mu2e is not on PATH: set up a muse build including mu2e-trig-config first")
+        sys.exit(
+            "mu2e is not on PATH: set up a muse build including mu2e-trig-config first"
+        )
     env = dict(os.environ)
     for var in ["OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"]:
         env[var] = "1"
     log_path = os.path.join(workdir, "local_trigger_results.log")
     cmd = [
-        "mu2e", "-c", os.path.join(repo, "test", "triggerTest.fcl"),
-        "-S", os.path.join(repo, "ci", "data_files.txt"),
-        "-n", "-1", "--nthreads", "1", "--nschedules", "1",
+        "mu2e",
+        "-c",
+        os.path.join(repo, "test", "triggerTest.fcl"),
+        "-S",
+        os.path.join(repo, "ci", "data_files.txt"),
+        "-n",
+        "-1",
+        "--nthreads",
+        "1",
+        "--nschedules",
+        "1",
     ]
     print("+ " + " ".join(cmd) + " > " + log_path)
     with open(log_path, "w") as f:
-        status = subprocess.run(cmd, cwd=workdir, env=env, stdout=f, stderr=subprocess.STDOUT).returncode
+        status = subprocess.run(
+            cmd, cwd=workdir, env=env, stdout=f, stderr=subprocess.STDOUT
+        ).returncode
     if status != 0:
         sys.exit("mu2e failed with status %i, see %s" % (status, log_path))
     with open(log_path) as f:
@@ -100,7 +115,20 @@ def find_remotes(repo, login):
 # Wait for GitHub to compute whether the PR can be merged
 def wait_mergeable(pr):
     for _ in range(30):
-        state = run(["gh", "pr", "view", pr, "-R", UPSTREAM, "--json", "mergeable", "--jq", ".mergeable"])
+        state = run(
+            [
+                "gh",
+                "pr",
+                "view",
+                pr,
+                "-R",
+                UPSTREAM,
+                "--json",
+                "mergeable",
+                "--jq",
+                ".mergeable",
+            ]
+        )
         if state != "UNKNOWN":
             return state
         time.sleep(10)
@@ -109,14 +137,28 @@ def wait_mergeable(pr):
 
 # --------------------------------------------------------------
 # Main
-parser = argparse.ArgumentParser(description="Update the CI reference trigger log in a PR to %s" % UPSTREAM)
+parser = argparse.ArgumentParser(
+    description="Update the CI reference trigger log in a PR to %s" % UPSTREAM
+)
 source = parser.add_mutually_exclusive_group(required=True)
-source.add_argument("--local", action="store_true", help="Run triggerTest.fcl locally to make the log")
+source.add_argument(
+    "--local", action="store_true", help="Run triggerTest.fcl locally to make the log"
+)
 source.add_argument("--url", help="URL of a CI trigger log")
-parser.add_argument("--workdir", help="Directory for the local job output (default: a new temporary directory)")
-parser.add_argument("--merge", action="store_true",
-                    help="Merge the PR with --admin once the required checks pass and there are no conflicts")
-parser.add_argument("--dry-run", action="store_true", help="Make the log and show the diff stat, without committing")
+parser.add_argument(
+    "--workdir",
+    help="Directory for the local job output (default: a new temporary directory)",
+)
+parser.add_argument(
+    "--merge",
+    action="store_true",
+    help="Merge the PR with --admin once the required checks pass and there are no conflicts",
+)
+parser.add_argument(
+    "--dry-run",
+    action="store_true",
+    help="Make the log and show the diff stat, without committing",
+)
 args = parser.parse_args()
 
 repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -150,9 +192,23 @@ try:
     source_text = "a local run of test/triggerTest.fcl" if args.local else args.url
     run(["git", "commit", "-am", "Update reference log"], cwd=worktree)
     run(["git", "push", fork, branch], cwd=worktree)
-    pr_url = run(["gh", "pr", "create", "-R", UPSTREAM, "--base", "main", "--head", "%s:%s" % (login, branch),
-                  "--title", "Update CI reference log",
-                  "--body", "Update `%s` from %s." % (REFERENCE, source_text)])
+    pr_url = run(
+        [
+            "gh",
+            "pr",
+            "create",
+            "-R",
+            UPSTREAM,
+            "--base",
+            "main",
+            "--head",
+            "%s:%s" % (login, branch),
+            "--title",
+            "Update CI reference log",
+            "--body",
+            "Update `%s` from %s." % (REFERENCE, source_text),
+        ]
+    )
     print("Opened " + pr_url)
     pr = pr_url.rstrip("/").split("/")[-1]
     if not args.merge:
@@ -160,7 +216,19 @@ try:
 
     # Wait for the required checks, then merge only if there are no conflicts
     time.sleep(15)
-    checks = subprocess.run(["gh", "pr", "checks", pr, "-R", UPSTREAM, "--required", "--watch", "--fail-fast"])
+    checks = subprocess.run(
+        [
+            "gh",
+            "pr",
+            "checks",
+            pr,
+            "-R",
+            UPSTREAM,
+            "--required",
+            "--watch",
+            "--fail-fast",
+        ]
+    )
     if checks.returncode != 0:
         sys.exit("Required checks did not pass, not merging %s" % pr_url)
     mergeable = wait_mergeable(pr)
