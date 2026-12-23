@@ -6,12 +6,16 @@ TrigTrkFilters : {
         eventModeConfig : [ { eventMode: OnSpill prescale:-1 }, { eventMode: OffSpill prescale:-1 } ]}
     TrkSHPS   : { module_type : PrescaleEvent
         eventModeConfig : [ { eventMode: OnSpill prescale:-1 }, { eventMode: OffSpill prescale:-1 } ]}
+    TrkLineSeedPS : { module_type : PrescaleEvent
+        eventModeConfig : [ { eventMode: OnSpill prescale:-1 }, { eventMode: OffSpill prescale:-1 } ]}
+    TrkLineTrackPS : { module_type : PrescaleEvent
+        eventModeConfig : [ { eventMode: OnSpill prescale:-1 }, { eventMode: OffSpill prescale:-1 } ]}
 
     TrkTCTCFilter: {
         module_type           : TimeClusterFilter
         timeClusterCollection : "TrkTCSimpleTimeCluster"
         ComboHitCollection    : "TrigComMakeSH"
-        minNStrawHits         : 12
+        minNStrawHits         : 4
         minNPlanes            : 1
         requireCaloCluster    : false
     }
@@ -20,11 +24,62 @@ TrigTrkFilters : {
         module_type    : StrawHitFilter
         shCollTag      : "TrigComMakeSH"
         maxDt          : 40
-        minEDep        : 0.00050000002
+        minEDep        : 0.0007
         minNGoodHits   : 2
         debugMode      : false
         debugBits      : []
         fillHistograms : false
+    }
+
+    TrigLineSeedFilter: {
+      module_type: "CosmicSeedFilter"
+      CosmicTrackSeedCollection: "TrigLineFinder"
+      cosmicseedFitFlag: [
+        "HelixOK",
+        "HelixConverged"
+      ]
+      debugLevel: 0
+      minNStrawHits : 6
+      minFracStrawHits : 0.75
+      maxTheta : 1
+      minNPanelStereo : 5
+    }
+
+    TrigLineTrackFilter : {
+      module_type   : KalSeedFilter
+      kalSeedCollections : [ "TrigKKLine" ]
+      noInfo : true
+      KalSeedCuts : [ {
+        requireCaloCluster : false
+        minFitCons : 0.0
+        minNStrawHits : 15
+        minMomentum : 300.0
+        maxMomentum : 1.0e6
+        minTanDip : -1.0e6
+        maxTanDip : 1.0e6
+        maxChi2DOF : 1.0e6
+        maxMomErr : 1e6
+        minD0 : -800.0
+        maxD0 :  800.0
+        minNStereo : 2
+        minNPlanes : 2
+      },
+      { # also select vertical tracks; these need to have a lot of hits
+        requireCaloCluster : false
+        minFitCons : 0.0
+        minNStrawHits : 30
+        minMomentum : 300.0
+        maxMomentum : 1e6
+        minTanDip : -1.0e6
+        maxTanDip : 1.0e6
+        maxChi2DOF : 1.0e6
+        maxMomErr : 1e6
+        minD0 : -800.0
+        maxD0 :  800.0
+        minNStereo : 1
+        minNPlanes : 1
+      }
+      ]
     }
 }
 
