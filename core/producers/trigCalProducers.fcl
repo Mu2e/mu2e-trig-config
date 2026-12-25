@@ -47,7 +47,7 @@ TrigCalProducers : {
   CaloHitMakerFast: {
     module_type   : "CaloHitsFromDTCEvents"
     diagLevel     : 0
-    deltaTPulses  : 5.
+    deltaTPulses  : 11.
     nPEperMeV     : 30
     noiseLevelMeV : 0.55
     nSigmaNoise   : 4
